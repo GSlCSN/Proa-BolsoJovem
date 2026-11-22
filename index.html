@@ -9,20 +9,20 @@
   <body>
     <nav class="navbar">
         <ul class="navlinks">
-            <li><a href="#inicio">Início</a></li>
-            <li><a href="#metas">Metas</a></li>
-            <li><a href="#financas" class="ativa">Finanças</a></li>
-            <li><a href="#investimentos">Investimentos</a></li>
-            <li><a href="#educacao">Educação</a></li>
-            <li><a href="#configuracoes" class="configuracao">Configurações</a></li>
+            <li><a href="#inicio" class="ativa"><img src="./img/inicio.png" alt=""> Início</a></li>
+            <li><a href="#metas"><img src="./img/metas_sidebar.png" alt="">Metas</a></li>
+            <li><a href="#financas"><img src="./img/financas_sidebar.png" alt="">Finanças</a></li>
+            <li><a href="#investimentos"><img src="./img/investimentos_sidebar.png" alt="">Investimentos</a></li>
+            <li><a href="#educacao"><img src="./img/educacional_sidebar.png" alt="">Educação</a></li>
+            <li><a href="#configuracoes" class="configuracao"><img src="./img/perfil.png" alt="">Configurações</a></li>
         </ul>
     </nav>
 
         <main>
 
-            <section class="tela" id="inicio">
+            <section class="tela ativa" id="inicio">
                 <header class="topo">
-                    <h1>Ola, *****</h1>
+                    <h1>Olá, ***!</h1>
                     <span>🔔</span>
                 </header>
 
@@ -38,19 +38,27 @@
 
                 <div class="card atalhos">
                     <div class="atalho">
-                        <div class="atalho-icone">💰</div>
+                        <div class="atalho-icone">
+                            <img src="./img/movimentacao.png" alt="">
+                        </div>
                         <p>Movimentações</p>
                     </div>
                     <div class="atalho">
-                        <div class="atalho-icone">🎯</div>
+                        <div class="atalho-icone">
+                            <img src="./img/metas_card.png" alt="">
+                        </div>
                         <p>Metas</p>
                     </div>
                     <div class="atalho">
-                        <div class="atalho-icone">💼</div>
+                        <div class="atalho-icone">
+                            <img src="./img/investimento_card.png" alt="">
+                        </div>
                         <p>Investimentos</p>
                     </div>
                     <div class="atalho">
-                        <div class="atalho-icone">🎓</div>
+                        <div class="atalho-icone">
+                            <img src="./img/educacao_financeira.png" alt="">
+                        </div>
                         <p>Educação Financeira</p>
                     </div>
                 </div>
@@ -58,14 +66,19 @@
                     <div class="card progresso">
                         <p>Sua jornada de aprendizado</p>
                         <a href="#educacao">Ver detalhes ></a>
-                        <div class="barra">
-                            <div class="barra-preenchida" style="width: 60%;"></div>
+                        <div class="progresso-linha">
+                            <div class="barra">
+                                <div class="barra-preenchida" style="width: 60%;"></div>
+                            </div>
+                            <span>60%</span>
                         </div>
-                        <span>60%</span>
                         <p>Continue aprendendo sobre investimentos</p>
                     </div>
                     <div class="card dica-do-dia">
-                        <h4>Dica do dia</h4>
+                        <div class="dica-do-dia-lampada">
+                            <h4>Dica do dia</h4>
+                            <img src="./img/dica_lampada.png" alt="">
+                        </div>
                         <p>Comece com pequenos hábitos. Guardar um pouco todo mês já faz diferença!</p>
                     </div>
                 </div>
@@ -75,7 +88,7 @@
                 <h1>Minhas metas</h1>
             </section>
 
-            <section class="tela ativa" id="financas">
+            <section class="tela" id="financas">
                 <section class="linha1">
                     <div class="card">
                         <h3>Últimas transações</h3>

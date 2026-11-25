@@ -5,12 +5,16 @@
     --cor-fundo: #121212;
     --cor-navbar: #1E1D1E;
     --cor-fundo-cards: #202020;
+    --cor-fundo-cards-escuro: #181818;
     --cor-link-ativo: #D4A72C;
     --cor-texto: #F5F5F5;
     --cor-verde-positivo: #22c55e;
     --cor-dashboard: #F59E0B;
     --cor-cards: #060606;
     --cor-usuario: #060606;
+    --cor-isento-ir: #C71002;
+    --cor-reserva-emergencia: #32C3C3;
+    --cor-renda-fixa: #C79902;
 }
 
 
@@ -112,6 +116,11 @@ main {
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+
+.topo p {
+    color: var(--cor-link-ativo);
+
 }
 
 /* Card padrão */
@@ -245,4 +254,165 @@ main {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
+}
+
+/* ==========================================================
+   7. TELA METAS
+   ========================================================== */
+.meta {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 30px;
+}
+
+.meta-icone {
+    font-size: 60px;
+}
+
+.lista-metas {
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    color: var(--cor-texto);
+}
+
+/* ==========================================================
+   8. TELA INVESTIMENTOS
+   ========================================================== */
+
+.abas {
+    display: flex;
+    flex: 1fr 1fr 1fr;
+    gap: 20px;
+    justify-content: center;
+}
+
+.produtos {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+.produto-linha {
+    display: flex;
+    align-content: space-between;
+}
+
+.etiqueta1 {
+    background-color: var(--cor-isento-ir);
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.etiqueta2 {
+    background-color: var(--cor-reserva-emergencia);
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.etiqueta3 {
+    background-color: var(--cor-renda-fixa);
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.linha-investimentos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.linha-investimentos .resumo-carteira{
+    background-color: var(--cor-fundo-cards-escuro);
+}
+
+.carteira-grafico {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+
+.cor-legenda {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border-radius: 3px;
+}
+
+.cor-legenda {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border-radius: 3px;
+}
+
+.renda-fixa {
+    background-color: var(--cor-renda-fixa);
+}
+
+.reserva {
+    background-color: var(--cor-reserva-emergencia);
+}
+
+.dicas-rapidas .mini-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.dicas-rapidas h2{
+    align-items: center;
+}
+
+.mini-cards .card {
+    background-color: var(--cor-fundo-cards-escuro);
+}
+
+/* ==========================================================
+   9. TELA EDUCACIONAL
+   ========================================================== */
+
+.modulos {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.modulos .card {
+    display: grid;
+    align-items: center;
+    text-align: center;
+}
+
+.jornada {
+    display: flex;
+    align-content: space-between;
+    align-items: center;
+}
+
+/* ==========================================================
+   10. TELA CONFIGURAÇÂO
+   ========================================================== */
+
+#configuracoes.ativa {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+
+.temas,
+.tamanhos-textos {
+    display: flex;
+    gap: 20px;
+}
+
+.reduzir-animacoes {
+    display: flex;
+    gap: 20px;
+}
+
+.sobre {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }

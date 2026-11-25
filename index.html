@@ -98,7 +98,61 @@
 
         <!-- ========== TELA: METAS ========== -->
         <section class="tela" id="metas">
-            <h1>Minhas metas</h1>
+            <header class="topo">
+                <div>
+                    <h1>Minhas metas</h1>
+                    <p>Defina objetivos e acompanhe seu progresso.</p>
+                </div>
+                <button>+ Nova Meta</button>
+            </header>
+
+            <div class="lista-metas">
+                <div class="card meta">
+                    <div class="meta-icone">💻</div>
+                    <div class="meta-info">
+                        <h3>Comprar um notebook</h3>
+                        <div class="progresso-linha">
+                        <div class="barra">
+                            <div class="barra-preenchida" style="width: 68%;"></div>
+                        </div>
+                            <span>68%</span>
+                        </div>
+                        <p>3.000,00 até 03/27</p>
+                    </div>
+                    <button>...</button>
+                </div>
+                
+                <div class="card meta">
+                    <div class="meta-icone">✈️</div>
+                    <div class="meta-info">
+                        <h3>Viagem dos Sonhos </h3>
+                        <div class="progresso-linha">
+                        <div class="barra">
+                            <div class="barra-preenchida" style="width: 89%;"></div>
+                        </div>
+                            <span>89%</span>
+                        </div>
+                        <p>5.000,00 até 05/27</p>
+                    </div>
+                    <button>...</button>
+                </div>
+                
+                <div class="card meta">
+                    <div class="meta-icone">🏠</div>
+                    <div class="meta-info">
+                        <h3>Investir em um imovel</h3>
+                        <div class="progresso-linha">
+                        <div class="barra">
+                            <div class="barra-preenchida" style="width: 42%;"></div>
+                        </div>
+                            <span>42%</span>
+                        </div>
+                        <p>25.000,00 até 01/28</p>
+                    </div>
+                    <button>...</button>
+                </div>
+                
+            </div>
         </section>
 
         <!-- ========== TELA: FINANÇAS ========== -->
@@ -151,17 +205,242 @@
 
         <!-- ========== TELA: INVESTIMENTOS ========== -->
         <section class="tela" id="investimentos">
-            <h1>Meus investimentos</h1>
+            <header>
+                <h1>Simulador de investimentos</h1>
+                <p>Descubra como seu dinheiro pode crescer.</p>
+            </header>
+
+            <div class="abas">
+                <button>Para você</button>
+                <button>Renda fixa</button>
+                <button>Diversifique</button>
+            </div>
+
+            <div class="produtos">
+
+                <div class="card produto">
+                    <span class="etiqueta">Isento de IR</span>
+                    <h3>LCA | DI 8 MESES</h3>
+                    <p class="risco-baixo">Risco baixo</p>
+
+                    <div class="produto-linha">
+                        <span>Aplicação mínima</span>
+                        <span>R$ 1.000,00</span>
+                    </div>
+
+                    <div class="produto-linha">
+                        <span>Resgate</span>
+                        <span>D+240</span>
+                    </div>
+
+                    <div class="produto-linha">
+                        <span>Rentabilidade</span>
+                        <span class="positivo">86,50% CDI</span>
+                    </div>
+                </div>
+
+                <div class="card produto">
+                    <span class="etiqueta">Reserva de Emergência</span>
+                    <h3>CDB | DI Santander</h3>
+                    <p class="risco-baixo">Risco baixo</p>
+
+                    <div class="produto-linha">
+                        <span>Aplicação mínima</span>
+                        <span>R$ 1,00</span>
+                    </div>
+
+                    <div class="produto-linha">
+                        <span>Resgate</span>
+                        <span>A qualquer momento</span>
+                    </div>
+
+                    <div class="produto-linha">
+                        <span>Rentabilidade</span>
+                        <span class="positivo">100% CDI</span>
+                    </div>
+                </div>
+
+                <div class="card produto">
+                    <span class="etiqueta">Renda Fixa DI</span>
+                    <h3>FUNDO | Premium DI </h3>
+                    <p class="risco-baixo">Risco baixo</p>
+
+                    <div class="produto-linha">
+                        <span>Aplicação mínima</span>
+                        <span>R$ 1,00</span>
+                    </div>
+
+                    <div class="produto-linha">
+                        <span>Resgate</span>
+                        <span>A qualquer momento</span>
+                    </div>
+
+                    <div class="produto-linha">
+                        <span>Rentabilidade</span>
+                        <span class="positivo">14,62% CDI</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="linha-investimentos">
+
+                <div class="card resumo-carteira">
+
+                    <h2>Resumo da carteira</h2>
+                    <h3 class="positivo">R$ 1.250,00</h3>
+
+                    <div class="carteira-grafico">
+
+                        <div class="pizza"></div>
+
+                        <div class="legenda">
+
+                            <p><span class="cor-legenda renda-fixa"></span> Renda fixa: 75%</p>
+
+                            <p><span class="cor-legenda reserva"></span> Reserva: 25%</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="card dicas-rapidas">
+
+                    <h2>Dicas rápidas</h2>
+
+                    <div class="mini-cards">
+
+                        <div class="card">
+
+                            <h2>Dica #1</h2>
+                            <p>Comece sua reserva de emergência com apenas R$ 1,00 em CDB com liquidez diária! </p>
+
+                        </div>
+
+                        <div class="card">
+
+                            <h2>Dica #2</h2>
+                            <p>A constância nos aportes é mais importante que o valor inicial. Invista todo mês! </p>
+
+                        </div>
+
+                    </div>
+                    
+                </div>
+
+            </div>
         </section>
 
         <!-- ========== TELA: EDUCAÇÃO ========== -->
         <section class="tela" id="educacao">
-            <h1>Meus Cursos</h1>
+            <header class="topo">
+                <div>
+                    <h1>Aprenda sobre dinheiro</h1>
+                    <p>Conhecimento é o primeiro passo para uma vida financeira saudavel.</p>
+                </div>
+            </header>
+            <div class="modulos">
+                <div class="card">
+                    <div class="modulo-icone">📖</div>
+                    <h3>Conceitos básicos</h3>
+                    <p>Entenda o que é orçamento,juros e inflação</p>
+                    <button>Acessar</button>
+                </div>
+                
+                <div class="card">
+                    <div class="modulo-icone">🧮</div>
+                    <h3>Simulador</h3>
+                    <p>Teste na pratica o que aprendeu</p>
+                    <button>Acessar</button>
+                </div>
+                
+                <div class="card">
+                    <div class="modulo-icone">🏆</div>
+                    <h3>Desafios</h3>
+                    <p>Responda perguntas e desenvolva seus conhecimentos</p>
+                    <button>Acessar</button>
+                </div>
+            </div>
+
+            <div class="card jornada">
+                <div>
+                    <h2>Sua jornada de aprendizado</h2>
+                    <div class="progresso-linha">
+                        <div class="barra">
+                            <div class="barra-preenchida" style="width: 60%;"></div>
+                        </div>
+                            <span>60%</span>
+                    </div>
+                    <p>Continue sua jornada!</p>
+
+                </div>
+                <span>🎓</span>
+            </div>
         </section>
 
         <!-- ========== TELA: CONFIGURAÇÕES ========== -->
         <section class="tela" id="configuracoes">
-            <h1>Minhas Configurações</h1>
+            <div class="config-opcoes">
+                <header>
+
+                    <h1>Configurações</h1>
+                    <p>Personalize sua experiência no Bolso Jovem.</p>
+
+                </header>
+
+                <div class="aparencia">
+                    <h2>Aparência</h2>
+
+                    <div class="temas">
+
+                        <h3>Tema</h3>
+
+                        <label><input type="radio" name="tema" checked> Escuro</label>
+                        <label><input type="radio" name="tema"> Claro</label>
+                        <label><input type="radio" name="tema"> Automatico</label>
+
+                    </div>
+
+                    <div class="tamanhos-textos">
+
+                        <h3>Tamanho do texto</h3>
+
+                        <label><input type="radio" name="tamanho-texto" checked>Padrão</label>
+                        <label><input type="radio" name="tamanho-texto">Médio</label>
+                        <label><input type="radio" name="tamanho-texto">Grande</label>
+
+                    </div>
+
+                </div>
+
+                <div class="reduzir-animacoes">
+                    <h3>Reduzir animação</h3>
+
+                    <input type="checkbox">
+
+                </div>
+
+                <div class="conta">
+
+                    <h2>Conta</h2>
+
+                    <button>Alterar perfil</button>
+
+                    <button>Sair da conta</button>
+
+                </div>
+            </div>
+
+            <aside class="card sobre">
+                <img src="./img/logo_configuracoes.png" alt="Bolso Jovem">
+                <h3>Sobre o Bolso Jovem</h3>
+                <p>Aprenda, organize e conquiste seus objetivos financeiros.</p>
+                <p>Versão 1.0.0</p>
+            </aside>
+
+
         </section>
     </main>
 

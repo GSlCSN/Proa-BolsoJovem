@@ -15,6 +15,7 @@
     --cor-isento-ir: #C71002;
     --cor-reserva-emergencia: #32C3C3;
     --cor-renda-fixa: #C79902;
+    --cor-acessibilidade: #005596;
 }
 
 
@@ -69,9 +70,16 @@ main {
     color: var(--cor-link-ativo);
 }
 
+.navlinks .ativa:hover {
+    color: var(--cor-texto);
+}
+
 .navlinks a.ativa {
+    width: 80%;
     background-color: var(--cor-link-ativo);
-    border-radius: 15px;
+    border-radius: 60px;
+    align-items: center;
+    margin: 0 auto;
 }
 
 .usuario {
@@ -148,6 +156,11 @@ main {
 /* ==========================================================
    5. TELA INÍCIO
    ========================================================== */
+
+/* --- Sino de notificação --- */
+.notificacao {
+    width: 32px;
+}
 
 /* --- Card do saldo --- */
 .resumo-periodo {

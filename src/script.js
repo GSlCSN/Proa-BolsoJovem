@@ -1,4 +1,4 @@
-const links = document.querySelectorAll(".navlinks a, .usuario");
+const links = document.querySelectorAll(".navlinks a, .usuario, .atalho-icone a");
 const telas = document.querySelectorAll(".tela");
 
 links.forEach(function (link) {

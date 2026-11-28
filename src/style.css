@@ -6,7 +6,7 @@
     --cor-navbar: #1E1D1E;
     --cor-fundo-cards: #202020;
     --cor-fundo-cards-escuro: #181818;
-    --cor-link-ativo: #D4A72C;
+    --cor-link-ativo: #423921;
     --cor-texto: #F5F5F5;
     --cor-verde-positivo: #22c55e;
     --cor-dashboard: #F59E0B;
@@ -67,7 +67,7 @@ main {
 }
 
 .navlinks a:hover {
-    color: var(--cor-link-ativo);
+    color: var(--cor-dashboard);
 }
 
 .navlinks .ativa:hover {
@@ -127,7 +127,7 @@ main {
 }
 
 .topo p {
-    color: var(--cor-link-ativo);
+    color: var(--cor-dashboard);
 
 }
 
@@ -147,7 +147,7 @@ main {
 }
 
 .barra-preenchida {
-    background-color: var(--cor-link-ativo);
+    background-color: var(--cor-dashboard);
     height: 100%;
     border-radius: 10px;
 }
@@ -187,6 +187,14 @@ main {
     cursor: pointer;
     font-size: 20px;
     color: black;
+}
+
+.saldo-valor button img {
+    width: 24px;
+}
+
+.saldo-grafico img {
+    width: 350px;
 }
 
 .positivo {
@@ -242,6 +250,10 @@ main {
     justify-content: space-between;
 }
 
+.dica-do-dia-lampada img {
+    width: 32px;
+}
+
 
 /* ==========================================================
    6. TELA FINANÇAS
@@ -281,6 +293,10 @@ main {
 
 .meta-icone {
     font-size: 60px;
+}
+
+.meta-icone img {
+    width: 80px;
 }
 
 .lista-metas {

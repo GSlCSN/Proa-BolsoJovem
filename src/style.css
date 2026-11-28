@@ -47,10 +47,16 @@ main {
     flex-direction: column;
 }
 
-.navbar .navlinks {
+.navbar,
+.navlinks{
     list-style: none;
     padding: 0;
     margin: 40px 0px;
+}
+
+.navlinks .submenu{
+    list-style: none;
+    padding-left: 15px;
 }
 
 .navlinks a {

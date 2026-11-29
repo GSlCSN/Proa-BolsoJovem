@@ -99,7 +99,7 @@ main {
 }
 
 .logo {
-    width: 170px;
+    width: 150px;
     margin: 40px 40px;
 }
 
@@ -444,4 +444,91 @@ main {
     display: flex;
     flex-direction: column;
     align-items: center;
+}
+
+/* ==========================================================
+   11. LOGIN E CADASTRO
+   ========================================================== */
+
+
+body.deslogado .navbar,
+body.deslogado main {
+    display: none;
+}
+
+.acesso {
+    display: none;
+}
+
+body.deslogado .acesso {
+    display: grid;
+    grid-template-columns: 1.7fr 1fr;
+    min-height: 100vh;
+}
+
+.tela-acesso {
+    display: none;
+}
+
+.tela-acesso.ativa {
+    display: flex;
+    flex-direction: column;
+}
+
+.acesso-marca {
+    background-color: var(--cor-fundo);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10px;
+}
+
+.logo-acesso {
+    display: flex;
+    margin-left: 10px;
+    margin-top: 10px;
+    align-items: center;
+}
+
+.logo-acesso p {
+    font-size: 60px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo-acesso img {
+    width: 200px;
+}
+
+.logo-acesso span {
+    color: var(--cor-dashboard);
+    margin-left: 10px;
+    margin-top: 30px;
+}
+
+.acesso-marca ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.acesso-marca li {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 20px;
+}
+
+.acesso-marca li img {
+    background-color: var(--cor-fundo-cards);
+    gap: 20px;
+    width: 50px;
+    padding: 8px;
+    border-radius: 25%;
+}
+
+.logo-porco {
+    width: 150px;
+    margin-left: 80px;
 }

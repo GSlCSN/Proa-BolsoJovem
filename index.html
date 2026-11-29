@@ -6,11 +6,133 @@
     <title>Bolsa Jovem</title>
     <link rel="stylesheet" href="./src/style.css" />
 </head>
-<body>
+<body class="deslogado">
+
+    <!-- ========== LOGIN E CADASTRO-->
+
+    <div class="acesso">
+
+        <aside class="acesso-marca">
+
+            <div class="logo-acesso">
+
+                <img src="./home-page2/logo.png" alt="Logo Bolso Jovem">
+
+                <div>
+
+                    <p>Bolso</p>
+                    <p><span>Jovem</span></p>
+
+                </div>
+
+            </div>
+
+            <p>Aprenda, planeje e conquiste seus objetivos financeiros</p>
+            
+            <ul>
+                <li><img src="./img/Login-Cadastro/material-symbols_finance-mode-rounded.svg" alt="">Controle suas finanças</li>
+                <li><img src="./img/Login-Cadastro/energy-icons_graduation-cap-20-bold.svg" alt="">Aprenda sobre investimentos</li>
+                <li><img src="./img/Login-Cadastro/Meta.svg" alt="">Realize seus planos</li>
+            </ul>
+
+            <img src="./home-page2/porquinho.png" alt="" class="logo-porco">
+
+        </aside>
+
+
+        <!-- ========== LOGIN ========== -->
+
+        <section class="tela-acesso card ativa" id="login">
+
+            <h1>Bem-vindo de volta!</h1>
+
+            <p>Acesse sua conta e continue sua jornada com Bolso Jovem.</p>
+
+            <form id="form-login">
+
+                <label class="campo">
+                    <img src="./img/Login-Cadastro/perfil.svg" alt="">
+                    <input type="email" id="login-perfil" placeholder="Seu gmail" required>
+                </label>
+                
+                <label class="campo">
+                    <img src="./img/Login-Cadastro/cadeado.svg" alt="">
+                    <input type="password" id="login-senha" placeholder="Sua senha" required>
+                    <button type="button" class="ver-senha"><img src="./img/olho_fechado.svg" alt="Mostrar senha"></button>
+                </label>
+
+                <div class="lembrar">
+                    <label><input type="checkbox">Lembrar de mim</label>
+                    <a href="#">Esqueceu a senha?</a>
+                </div>
+
+                <p id="erro-login"></p>
+                <button type="submit">Entrar →</button>
+
+            </form>
+
+            <p>OU</p>
+
+            <button type="button">
+                <img src="./img/Login-Cadastro/Simbolo-google.svg" alt="Login gmail">
+                <p>Login com o Google</p>
+            </button>
+
+            <p>Ainda não tem uma conta? <a href="#cadastro" class="trocar-acesso">Cadastre-se</a></p>
+
+        </section>
+
+        <!-- ========== CADASTRO ========== -->
+
+        <section class="tela-acesso card" id="cadastro">
+
+            <h1>Crie uma conta!</h1>
+            <p>Cria sua conta no Bolso Jovem e tenha controle fácil sobre suas finanças.</p>
+
+            <form id="form-cadastro">
+
+                <label class="campo">
+                    <img src="./img/Login-Cadastro/perfil.svg" alt="">
+                    <input type="email" id="cadastro-perfil" placeholder="Seu gmail" required>
+                </label>
+
+                <label class="campo">
+                    <img src="./img/Login-Cadastro/perfil.svg" alt="">
+                    <input type="text" id="cadastro-nome" placeholder="Seu nome" required>
+                </label>
+
+                <label class="campo">
+                    <img src="./img/Login-Cadastro/cadeado.svg" alt="">
+                    <input type="password" id="cadastro-senha" placeholder="Sua senha" required>
+                    <button type="button"><img src="./img/olho_fechado.svg" alt="Ver senha"></button>
+                </label>
+
+                <label class="campo">
+                    <img src="./img/Login-Cadastro/cadeado.svg" alt="">
+                    <input type="password" id="cadastro-senha-confirmacao" placeholder="Confirmme a senha" required>
+                    <button type="button"><img src="./img/olho_fechado.svg" alt="Ver senha"></button>
+                </label>
+
+                <div class="termos-uso">
+                    <label><input type="checkbox" required>Li e aceito os Termos de Uso e a Política de Privacidade.</label>
+                </div>
+                
+                <div class="comunicacoes">
+                    <label><input type="checkbox">Aceito receber comunicações promocionais e ofertas.</label>
+                </div>
+
+                <p id="erro-cadastro"></p>
+                <button type="submit">Cadastrar</button>
+            </form>
+
+            <p>Já tem uma conta? <a href="#login" class="trocar-acesso">Entrar</a></p>
+
+        </section>
+    </div>
 
     <!-- ========== NAVBAR ========== -->
     <nav class="navbar">
-        <img class="logo" src="./img/Navbar/bolso_jovem_logo_transparente.png" alt="Bolso Jovem">
+        <img class="logo" src="./home-page2/logo.png" alt="Bolso Jovem">
         <ul class="navlinks">
             <li><a href="#inicio" class="ativa"><img src="./img/Navbar/inicio.svg" alt=""> Início</a></li>
             <li><a href="#metas"><img src="./img/Navbar/metas_sidebar.svg" alt="">Metas</a></li>
@@ -450,7 +572,7 @@
             </div>
 
             <aside class="card sobre">
-                <img src="./img/logo_configuracoes.svg" alt="Bolso Jovem">
+                <img src="./img/Navbar/logo_configuracoes.svg" alt="Bolso Jovem">
                 <h3>Sobre o Bolso Jovem</h3>
                 <p>Aprenda, organize e conquiste seus objetivos financeiros.</p>
                 <p>Versão 1.0.0</p>

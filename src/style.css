@@ -477,12 +477,12 @@ body.deslogado .acesso {
     display: grid;
     grid-template-columns: 1.16fr 1fr;
     min-height: 100vh;
-    background-color: #000000;
+    background-color: var(--cor-fundo);
 }
 
 /* --- Coluna esquerda (marca) --- */
 .acesso-marca {
-    background-color: #000000;
+    background-color: var(--cor-fundo);
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -840,7 +840,7 @@ body.deslogado .acesso {
 }
 
 .acesso:has(#cadastro.ativa) .acesso-marca li img {
-    background-color: var(--cor-dourado-claro);
+    background-color: var(--cor-fundo-cards);
 }
 
 #cadastro h1 {

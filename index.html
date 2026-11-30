@@ -42,17 +42,17 @@
 
         <!-- ========== LOGIN ========== -->
 
-        <section class="tela-acesso card ativa" id="login">
+        <section class="tela-acesso card" id="login">
 
             <h1>Bem-vindo de volta!</h1>
 
-            <p>Acesse sua conta e continue sua jornada com Bolso Jovem.</p>
+            <p class="descricao-texto">Acesse sua conta e continue sua jornada com Bolso Jovem.</p>
 
             <form id="form-login">
 
                 <label class="campo">
                     <img src="./img/Login-Cadastro/perfil.svg" alt="">
-                    <input type="email" id="login-perfil" placeholder="Seu gmail" required>
+                    <input type="email" id="login-perfil" placeholder="Seu e-mail" required>
                 </label>
                 
                 <label class="campo">
@@ -67,33 +67,37 @@
                 </div>
 
                 <p id="erro-login"></p>
-                <button type="submit">Entrar →</button>
+                <button type="submit" class="botao-entrar">Entrar →</button>
 
             </form>
 
-            <p>OU</p>
+            <p class="divisor">ou</p>
 
-            <button type="button">
+            <button type="button" class="botao-entrar-google">
                 <img src="./img/Login-Cadastro/Simbolo-google.svg" alt="Login gmail">
-                <p>Login com o Google</p>
+                <span>Entrar com Google</span>
             </button>
 
-            <p>Ainda não tem uma conta? <a href="#cadastro" class="trocar-acesso">Cadastre-se</a></p>
+            <div class="final-pagina">
+                <p>Ainda não tem uma conta?</p>
+                
+                <a href="#cadastro" class="trocar-acesso">Cadastre-se</a>
+            </div>
 
         </section>
 
         <!-- ========== CADASTRO ========== -->
 
-        <section class="tela-acesso card" id="cadastro">
+        <section class="tela-acesso card ativa" id="cadastro">
 
             <h1>Crie uma conta!</h1>
-            <p>Cria sua conta no Bolso Jovem e tenha controle fácil sobre suas finanças.</p>
+            <p class="descricao-texto">Crie sua conta no Bolso Jovem e tenha controle fácil sobre suas finanças.</p>
 
             <form id="form-cadastro">
 
                 <label class="campo">
                     <img src="./img/Login-Cadastro/perfil.svg" alt="">
-                    <input type="email" id="cadastro-perfil" placeholder="Seu gmail" required>
+                    <input type="email" id="cadastro-perfil" placeholder="Seu e-mail" required>
                 </label>
 
                 <label class="campo">
@@ -104,28 +108,33 @@
                 <label class="campo">
                     <img src="./img/Login-Cadastro/cadeado.svg" alt="">
                     <input type="password" id="cadastro-senha" placeholder="Sua senha" required>
-                    <button type="button"><img src="./img/olho_fechado.svg" alt="Ver senha"></button>
+                    <button type="button" class="ver-senha"><img src="./img/olho_fechado.svg" alt="Mostrar senha"></button>
                 </label>
 
                 <label class="campo">
                     <img src="./img/Login-Cadastro/cadeado.svg" alt="">
-                    <input type="password" id="cadastro-senha-confirmacao" placeholder="Confirmme a senha" required>
-                    <button type="button"><img src="./img/olho_fechado.svg" alt="Ver senha"></button>
+                    <input type="password" id="cadastro-senha-confirmacao" placeholder="Confirme sua senha" required>
+                    <button type="button" class="ver-senha"><img src="./img/olho_fechado.svg" alt="Mostrar senha"></button>
                 </label>
 
                 <div class="termos-uso">
-                    <label><input type="checkbox" required>Li e aceito os Termos de Uso e a Política de Privacidade.</label>
+                    <label><input type="checkbox" required><span>Li e aceito os <strong>Termos de Uso</strong> e a <strong>Política de Privacidade</strong>.</span></label>
                 </div>
                 
                 <div class="comunicacoes">
-                    <label><input type="checkbox">Aceito receber comunicações promocionais e ofertas.</label>
+                    <label><input type="checkbox"><span>Aceito receber comunicações promocionais e ofertas.</span></label>
                 </div>
 
                 <p id="erro-cadastro"></p>
-                <button type="submit">Cadastrar</button>
+                <button type="submit" class="botao-entrar">Criar sua conta →</button>
             </form>
 
-            <p>Já tem uma conta? <a href="#login" class="trocar-acesso">Entrar</a></p>
+            <a href="#login" class="trocar-acesso botao-cancelar">Cancelar</a>
+
+            <div class="final-pagina">
+                <p>Já possui uma conta?</p>
+                <a href="#login" class="trocar-acesso">Entrar</a>
+            </div>
 
         </section>
     </div>

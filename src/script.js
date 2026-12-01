@@ -1,87 +1,116 @@
 const links = document.querySelectorAll(".navlinks a, .usuario, .atalho-icone a");
 const telas = document.querySelectorAll(".tela");
+const acesso = document.querySelector(".acesso");
 
-links.forEach(function (link) {
-    link.addEventListener("click", function (evento) {
+function abrirTela(id) {
+    const tela = document.getElementById(id);
+    if (!tela) return;
+    telas.forEach((item) => item.classList.toggle("ativa", item === tela));
+    links.forEach((link) => link.classList.toggle("ativa", link.hash === `#${id}`));
+}
+
+links.forEach((link) => link.addEventListener("click", (evento) => {
+    evento.preventDefault();
+    abrirTela(link.hash.slice(1));
+}));
+
+document.querySelectorAll(".trocar-acesso").forEach((link) => {
+    link.addEventListener("click", (evento) => {
         evento.preventDefault();
-
-        const idDaTela = link.getAttribute("href").replace("#", "");
-
-        telas.forEach( function (tela) {
-            tela.classList.remove("ativa");
+        document.querySelectorAll(".tela-acesso").forEach((tela) => {
+            tela.classList.toggle("ativa", tela.id === link.hash.slice(1));
         });
-
-        document.getElementById(idDaTela).classList.add("ativa");
-
-        links.forEach( function (linkcss) {
-            linkcss.classList.remove("ativa");
-        });
-
-        link.classList.add("ativa");
-    })
-})
-
-const linksAcesso = document.querySelectorAll(".trocar-acesso");
-const telasAcesso = document.querySelectorAll(".tela-acesso");
-
-linksAcesso.forEach(function (linkacesso) {
-    linkacesso.addEventListener("click", function (evento) {
-        evento.preventDefault();
-
-        const idDaTela = linkacesso.getAttribute("href").replace("#", "");
-
-        telasAcesso.forEach(function (tela) {
-            tela.classList.remove("ativa");
-        });
-
-        document.getElementById(idDaTela).classList.add("ativa");
     });
 });
 
-const botoesVerSenha = document.querySelectorAll(".ver-senha");
-
-botoesVerSenha.forEach(function (botao) {
-    
-    botao.addEventListener("click", function () {
-        
+document.querySelectorAll(".ver-senha").forEach((botao) => {
+    botao.addEventListener("click", () => {
         const input = botao.parentElement.querySelector("input");
-
         const imagem = botao.querySelector("img");
-
-        if (input.type === "password") {
-            input.type = "text";
-            imagem.src = "./img/olho_aberto.svg";
-        } else {
-            input.type = "password";
-            imagem.src = "./img/olho_fechado.svg";
-        };
-
+        const mostrar = input.type === "password";
+        input.type = mostrar ? "text" : "password";
+        imagem.src = mostrar ? "./img/Login-Cadastro/olho_aberto.svg" : "./img/Login-Cadastro/olho_fechado.svg";
+        imagem.alt = mostrar ? "Ocultar senha" : "Mostrar senha";
+        botao.setAttribute("aria-label", imagem.alt);
     });
 });
+
+function lerUsuarios() {
+    try {
+        const dados = JSON.parse(localStorage.getItem("usuarios") || "[]");
+        return Array.isArray(dados) ? dados : [];
+    } catch {
+        return [];
+    }
+}
+
+function entrar(usuario) {
+    localStorage.setItem("usuarioAtual", JSON.stringify({ nome: usuario.nome, email: usuario.email }));
+    document.body.classList.remove("deslogado");
+    document.querySelector(".topo h1").textContent = `Olá, ${usuario.nome}!`;
+    document.querySelector(".usuario span").textContent = usuario.nome;
+    abrirTela("inicio");
+}
 
 const formCadastro = document.getElementById("form-cadastro");
-const erroCadastro = document.getElementById("erro-cadastro");
-
-formCadastro.addEventListener("submit", function (evento) {
-    evento.preventDefault();  
-
-    const nome = document.getElementById("cadastro-nome").value;
-    const email = document.getElementById("cadastro-perfil").value;
+formCadastro?.addEventListener("submit", (evento) => {
+    evento.preventDefault();
+    const nome = document.getElementById("cadastro-nome").value.trim();
+    const email = document.getElementById("cadastro-perfil").value.trim().toLowerCase();
     const senha = document.getElementById("cadastro-senha").value;
     const confirmacao = document.getElementById("cadastro-senha-confirmacao").value;
+    const erro = document.getElementById("erro-cadastro");
 
     if (senha !== confirmacao) {
-        erroCadastro.textContent = "As senhas não são iguais.";
-        return; 
+        erro.textContent = "As senhas não são iguais.";
+        return;
     }
-
-    const usuarios = JSON.parse(localStorage.getItem("usuarios")) || [];
-
-    usuarios.push({ nome: nome, email: email, senha: senha });
-
+    const usuarios = lerUsuarios();
+    if (usuarios.some((usuario) => usuario.email === email)) {
+        erro.textContent = "Já existe uma conta com esse e-mail.";
+        return;
+    }
+    usuarios.push({ nome, email, senha });
     localStorage.setItem("usuarios", JSON.stringify(usuarios));
-
-    alert("Conta criada! Agora faça o login.");
-    document.getElementById("cadastro").classList.remove("ativa");
-    document.getElementById("login").classList.add("ativa");
+    erro.textContent = "";
+    document.getElementById("login-perfil").value = email;
+    document.querySelector('.trocar-acesso[href="#login"]').click();
+    document.getElementById("erro-login").textContent = "Conta criada. Entre com seu e-mail e senha.";
 });
+
+const formLogin = document.getElementById("form-login");
+formLogin?.addEventListener("submit", (evento) => {
+    evento.preventDefault();
+    const email = document.getElementById("login-perfil").value.trim().toLowerCase();
+    const senha = document.getElementById("login-senha").value;
+    const erro = document.getElementById("erro-login");
+    const usuario = lerUsuarios().find((item) => item.email === email && item.senha === senha);
+    if (!usuario) {
+        erro.textContent = "E-mail ou senha incorretos.";
+        return;
+    }
+    erro.textContent = "";
+    entrar(usuario);
+});
+
+document.querySelector(".conta button:last-child")?.addEventListener("click", () => {
+    localStorage.removeItem("usuarioAtual");
+    document.body.classList.add("deslogado");
+    document.querySelectorAll(".tela-acesso").forEach((tela) => tela.classList.toggle("ativa", tela.id === "login"));
+});
+
+const botaoSaldo = document.querySelector(".saldo-valor button");
+botaoSaldo?.addEventListener("click", () => {
+    const valor = botaoSaldo.parentElement;
+    const oculto = valor.dataset.oculto !== "false";
+    valor.dataset.oculto = String(!oculto);
+    valor.firstChild.textContent = oculto ? "R$ 1.250,00 " : "R$ ****,** ";
+    botaoSaldo.querySelector("img").src = oculto ? "./img/Login-Cadastro/olho_aberto.svg" : "./img/Login-Cadastro/olho_fechado.svg";
+});
+
+try {
+    const sessao = JSON.parse(localStorage.getItem("usuarioAtual") || "null");
+    if (sessao?.nome) entrar(sessao);
+} catch {
+    localStorage.removeItem("usuarioAtual");
+}

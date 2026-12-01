@@ -32,6 +32,7 @@
    2. BASE
    ========================================================== */
 body {
+    margin: 0;
     background-color: var(--cor-fundo);
     color: var(--cor-texto);
     font-family: "Roboto", sans-serif;
@@ -277,10 +278,19 @@ main {
     gap: 20px;
 }
 
+.linha1 .card {
+    border: 1px solid var(--cor-dashboard);
+    max-height: 382px;
+}
+
 .linha2 {
     display: grid;
     grid-template-columns: 1.2fr 1fr;
     gap: 20px;
+}
+
+.linha2 .card {
+    border: 1px solid var(--cor-dashboard);
 }
 
 .coluna-direita {
@@ -292,6 +302,72 @@ main {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
+}
+
+.transacao,
+.transacao-info {
+    display: flex;
+    align-items: center;
+}
+
+.transacao {
+    justify-content: space-between;
+}
+
+.transacao-info {
+    gap: 19px;
+}
+
+.transacao p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.transacao-nome-data p,
+.transacao-nome-data h2 {
+    margin: 5%;
+}
+
+.transacao-nome-data p {
+    font-size: 10px;
+}
+
+.icone-transacao {
+    width: 50px;
+    height: 50px;
+}
+
+.gastos {
+    display: grid;
+}
+
+.gastos .mini-cards {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 16px;
+    margin: 0;
+    justify-content: space-between;
+}
+
+.grafico-gastos {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+}
+
+.gastos-info {
+    min-width: 0;
+}
+
+.gastos-info-dados h2,
+.gastos-info-dados p {
+    margin: 4px 0;
+}
+
+.linha1 .card h3 {
+    font-size: 24px;
 }
 
 /* ==========================================================
@@ -638,6 +714,46 @@ body.deslogado .acesso {
     display: flex;
     flex-direction: column;
     gap: 28px;
+}
+
+@media (max-width: 1050px) {
+    main { margin-left: 250px; }
+    .navbar { width: 230px; }
+    .tela { padding: 20px; }
+    .cards-baixo, .linha1, .linha2, .linha-investimentos { grid-template-columns: 1fr 1fr; }
+    .produtos { grid-template-columns: 1fr 1fr; }
+    .carteira-grafico { gap: 30px; }
+}
+
+@media (max-width: 700px) {
+    body.deslogado .acesso { grid-template-columns: 1fr; }
+    .acesso-marca { display: none; }
+    .tela-acesso.ativa { padding: 32px 20px; min-height: 100vh; box-sizing: border-box; }
+    .tela-acesso h1 { font-size: 30px; }
+    .descricao-texto { font-size: 16px; }
+
+    .navbar {
+        width: 100%; height: auto; position: sticky; top: 0; z-index: 5;
+        flex-direction: row; align-items: center; overflow-x: auto;
+    }
+    .navbar .logo { width: 72px; margin: 8px; }
+    .navbar .navlinks { display: flex; margin: 0; }
+    .navlinks a { padding: 10px; font-size: 0; }
+    .navlinks img { width: 22px; }
+    .navlinks a.ativa { width: auto; }
+    .usuario { margin: 0 8px 0 auto; padding: 8px; }
+    .usuario span { display: none; }
+    main { margin-left: 0; }
+    .tela { padding: 16px; }
+    .resumo-periodo { padding: 20px; }
+    .saldo-grafico { display: none; }
+    .cards-baixo, .linha1, .linha2, .linha2 .mini-cards,
+    .produtos, .linha-investimentos, .dicas-rapidas .mini-cards,
+    .modulos, #configuracoes.ativa { grid-template-columns: 1fr; }
+    .abas { flex-wrap: wrap; }
+    .meta { gap: 12px; }
+    .meta-icone img { width: 52px; }
+    .temas, .tamanhos-textos { flex-wrap: wrap; }
 }
 
 .campo {

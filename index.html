@@ -1,663 +1,690 @@
-<!doctype html>
-<html lang="pt-br">
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bolsa Jovem</title>
-    <link rel="stylesheet" href="./src/style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bolso Jovem | Cuide melhor do seu dinheiro</title>
+
+    <meta name="description"
+        content="Organize seu dinheiro, acompanhe seus gastos e aprenda a cuidar melhor da sua vida financeira com o Bolso Jovem.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="./Vector.svg"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
-<body class="deslogado">
 
-    <!-- ========== LOGIN E CADASTRO ========== -->
+<body>
 
-    <div class="acesso">
+    <div class="background-container">
 
-        <aside class="acesso-marca">
+        <!-- Vídeo de fundo -->
+        <video
+            class="background-video"
+            autoplay
+            muted
+            loop
+            playsinline
+        >
+            <source src="./Gravação de Tela 2026-11-26 220851.mp4" type="video/mp4">
+        </video>
 
-            <div class="logo-acesso">
+        <!-- Camada escura sobre o vídeo para melhorar a leitura -->
+        <div class="background-overlay"></div>
 
-                <img src="./home-page2/logo.png" alt="Logo Bolso Jovem">
-
-                <div>
-
-                    <p>Bolso</p>
-                    <p><span>Jovem</span></p>
-
-                </div>
-
-            </div>
-
-            <p>Aprenda, planeje e conquiste seus objetivos financeiros</p>
-            
-            <ul>
-                <li><img src="./img/Login-Cadastro/material-symbols_finance-mode-rounded.svg" alt="">Controle suas finanças</li>
-                <li><img src="./img/Login-Cadastro/energy-icons_graduation-cap-20-bold.svg" alt="">Aprenda sobre investimentos</li>
-                <li><img src="./img/Login-Cadastro/Meta.svg" alt="">Realize seus planos</li>
-            </ul>
-
-            <img src="./home-page2/porquinho.png" alt="" class="logo-porco">
-
-        </aside>
-
-
-        <!-- ========== LOGIN ========== -->
-
-        <section class="tela-acesso card ativa" id="login">
-
-            <h1>Bem-vindo de volta!</h1>
-
-            <p class="descricao-texto">Acesse sua conta e continue sua jornada com Bolso Jovem.</p>
-
-            <form id="form-login">
-
-                <label class="campo">
-                    <img src="./img/Login-Cadastro/perfil.svg" alt="">
-                    <input type="email" id="login-perfil" placeholder="Seu e-mail" required>
-                </label>
-                
-                <label class="campo">
-                    <img src="./img/Login-Cadastro/cadeado.svg" alt="">
-                    <input type="password" id="login-senha" placeholder="Sua senha" required>
-                    <button type="button" class="ver-senha"><img src="./img/Login-Cadastro/olho_fechado.svg" alt="Mostrar senha"></button>
-                </label>
-
-                <div class="lembrar">
-                    <label><input type="checkbox">Lembrar de mim</label>
-                    <a href="#">Esqueceu a senha?</a>
-                </div>
-
-                <p id="erro-login"></p>
-                <button type="submit" class="botao-entrar">Entrar →</button>
-
-            </form>
-
-            <p class="divisor">ou</p>
-
-            <button type="button" class="botao-entrar-google">
-                <img src="./img/Login-Cadastro/Simbolo-google.svg" alt="Login gmail">
-                <span>Entrar com Google</span>
-            </button>
-
-            <div class="final-pagina">
-                <p>Ainda não tem uma conta?</p>
-                
-                <a href="#cadastro" class="trocar-acesso">Cadastre-se</a>
-            </div>
-
-        </section>
-
-        <!-- ========== CADASTRO ========== -->
-
-        <section class="tela-acesso card" id="cadastro">
-
-            <h1>Crie uma conta!</h1>
-            <p class="descricao-texto">Crie sua conta no Bolso Jovem e tenha controle fácil sobre suas finanças.</p>
-
-            <form id="form-cadastro">
-
-                <label class="campo">
-                    <img src="./img/Login-Cadastro/perfil.svg" alt="">
-                    <input type="email" id="cadastro-perfil" placeholder="Seu e-mail" required>
-                </label>
-
-                <label class="campo">
-                    <img src="./img/Login-Cadastro/perfil.svg" alt="">
-                    <input type="text" id="cadastro-nome" placeholder="Seu nome" required>
-                </label>
-
-                <label class="campo">
-                    <img src="./img/Login-Cadastro/cadeado.svg" alt="">
-                    <input type="password" id="cadastro-senha" placeholder="Sua senha" required>
-                    <button type="button" class="ver-senha"><img src="./img/Login-Cadastro/olho_fechado.svg" alt="Mostrar senha"></button>
-                </label>
-
-                <label class="campo">
-                    <img src="./img/Login-Cadastro/cadeado.svg" alt="">
-                    <input type="password" id="cadastro-senha-confirmacao" placeholder="Confirme sua senha" required>
-                    <button type="button" class="ver-senha"><img src="./img/Login-Cadastro/olho_aberto.svg" alt="Mostrar senha"></button>
-                </label>
-
-                <div class="termos-uso">
-                    <label><input type="checkbox" required><span>Li e aceito os <strong>Termos de Uso</strong> e a <strong>Política de Privacidade</strong>.</span></label>
-                </div>
-                
-                <div class="comunicacoes">
-                    <label><input type="checkbox"><span>Aceito receber comunicações promocionais e ofertas.</span></label>
-                </div>
-
-                <p id="erro-cadastro"></p>
-                <button type="submit" class="botao-entrar">Criar sua conta →</button>
-            </form>
-
-            <a href="#login" class="trocar-acesso botao-cancelar">Cancelar</a>
-
-            <div class="final-pagina">
-                <p>Já possui uma conta?</p>
-                <a href="#login" class="trocar-acesso">Entrar</a>
-            </div>
-
-        </section>
     </div>
 
-    <!-- ========== NAVBAR ========== -->
-    <nav class="navbar">
-        <img class="logo" src="./home-page2/logo.png" alt="Bolso Jovem">
-        <ul class="navlinks">
-            <li><a href="#inicio" class="ativa"><img src="./img/Navbar/inicio.svg" alt=""> Início</a></li>
-            <li><a href="#metas"><img src="./img/Navbar/metas_sidebar.svg" alt="">Metas</a></li>
-            <li><a href="#financas"><img src="./img/Navbar/financas_sidebar.svg" alt="">Finanças</a></li>
-            <li><a href="#investimentos"><img src="./img/Navbar/investimentos_sidebar.svg" alt="">Investimentos</a></li>
-            <li><a href="#educacao"><img src="./img/Navbar/educacional_sidebar.svg" alt="">Educação</a></li>
-        </ul>
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+        <div class="container conteudo-cabecalho">
 
-        <a href="#configuracoes" class="usuario">
-            <img src="./img/Login-Cadastro/perfil.svg" alt="">
-            <span>*****</span>    
-        </a>
-    </nav>
+            <a href="#inicio" class="logo-site">
+                <img src="./logo.png" class="simbolo-logo">
+                <span>Bolso <strong>Jovem</strong></span>
+            </a>
+
+            <nav class="menu-navegacao">
+                <a href="#inicio" class="link-menu ativo">Início</a>
+                <a href="#sobre" class="link-menu">Sobre</a>
+                <a href="#funcionalidades" class="link-menu">Funcionalidades</a>
+                <a href="#aprendizado" class="link-menu">Aprendizado</a>
+                <a href="#faq" class="link-menu">Dúvidas</a>
+            </nav>
+
+            <div class="botoes-cabecalho">
+                <a href="../index.html" class="botao-entrar">Entrar</a>
+                <a href="../index.html" class="botao botao-dourado">Criar conta</a>
+            </div>
+
+        </div>
+    </header>
+
 
     <main>
 
-        <!-- ========== TELA: INÍCIO ========== -->
-        <section class="tela ativa" id="inicio">
-            <header class="topo">
-                <h1>Olá, ***!</h1>
-                <img class="notificacao" src="./img/notificacao.svg" alt="Notificações">
-            </header>
+        <!-- APRESENTAÇÃO PRINCIPAL -->
+        <section class="apresentacao" id="inicio">
 
-            <!-- Card do saldo -->
-            <div class="resumo-periodo">
-                <div class="saldo-info">
-                    <p class="saldo-titulo">Seu saldo</p>
-                    <p class="saldo-valor">R$ ****,** <button><img src="./img/Login-Cadastro/olho_fechado.svg" alt="Mostrar saldo"></button></p>
-                    <p><span class="positivo">↑ 8%</span> Em relação ao mês anterior</p>
-                </div>
-                <div class="saldo-grafico"><img src="./img/grafico_saldo.svg" alt=""></div>
-            </div>
+            <div class="container conteudo-apresentacao">
 
-            <!-- Atalhos -->
-            <div class="card atalhos">
-                <div class="atalho">
-                    <div class="atalho-icone">
-                        <a href="#financas"><img src="./img/Navbar/financas_sidebar.svg" alt=""></a>
-                    </div>
-                    <p>Finanças</p>
-                </div>
-                <div class="atalho">
-                    <div class="atalho-icone">
-                        <a href="#metas"><img src="./img/Navbar/metas_sidebar.svg" alt=""></a>
-                    </div>
-                    <p>Metas</p>
-                </div>
-                <div class="atalho">
-                    <div class="atalho-icone">
-                        <a href="#investimentos"><img src="./img/Navbar/investimentos_sidebar.svg" alt=""></a>
-                    </div>
-                    <p>Investimentos</p>
-                </div>
-                <div class="atalho">
-                    <div class="atalho-icone">
-                        <a href="#educacao"><img src="./img/Navbar/educacional_sidebar.svg" alt=""></a>
-                    </div>
-                    <p>Educação Financeira</p>
-                </div>
-            </div>
+                <div class="texto-apresentacao">
 
-            <!-- Cards de baixo: progresso + dica do dia -->
-            <div class="cards-baixo">
-                <div class="card progresso">
-                    <p>Sua jornada de aprendizado</p>
-                    <a href="#educacao">Ver detalhes ></a>
-                    <div class="progresso-linha">
-                        <div class="barra">
-                            <div class="barra-preenchida" style="width: 60%;"></div>
+                    <span class="etiqueta">
+                        <span class="ponto-etiqueta"></span>
+                        Sua vida financeira começa aqui
+                    </span>
+
+                    <h1>
+                        Seu dinheiro merece
+                        <span>um futuro melhor.</span>
+                    </h1>
+
+                    <p>
+                        Organize seus gastos, acompanhe suas conquistas
+                        e aprenda a cuidar do seu dinheiro de um jeito
+                        simples e prático.
+                    </p>
+
+                    <div class="botoes-apresentacao">
+                        <a href="cadastro" class="botao botao-dourado">
+                            Começar agora
+                            <span>→</span>
+                        </a>
+
+                        <a href="sobre" class="botao botao-contorno">
+                            Conhecer o projeto
+                        </a>
+                    </div>
+
+                    <div class="informacoes-apresentacao">
+
+                        <div class="item-informacao">
+                            <span class="icone-informacao">✓</span>
+                            <span>Organização financeira</span>
                         </div>
-                        <span>60%</span>
+
+                        <div class="item-informacao">
+                            <span class="icone-informacao">✓</span>
+                            <span>Aprendizado acessível</span>
+                        </div>
+
                     </div>
-                    <p>Continue aprendendo sobre investimentos</p>
+
                 </div>
 
-                <div class="card dica-do-dia">
-                    <div class="dica-do-dia-lampada">
-                        <h4>Dica do dia</h4>
-                        <img src="./img/dica_lampada.svg" alt="">
-                    </div>
-                    <p>Comece com pequenos hábitos. Guardar um pouco todo mês já faz diferença!</p>
-                </div>
             </div>
+
         </section>
 
-        <!-- ========== TELA: METAS ========== -->
-        <section class="tela" id="metas">
-            <header class="topo">
-                <div>
-                    <h1>Minhas metas</h1>
-                    <p>Defina objetivos e acompanhe seu progresso.</p>
-                </div>
-                <button>+ Nova Meta</button>
-            </header>
 
-            <div class="lista-metas">
-                <div class="card meta">
-                    <div class="meta-icone"><img src="./img/Metas/notebook.svg" alt=""></div>
-                    <div class="meta-info">
-                        <h3>Comprar um notebook</h3>
-                        <div class="progresso-linha">
-                        <div class="barra">
-                            <div class="barra-preenchida" style="width: 68%;"></div>
-                        </div>
-                            <span>68%</span>
-                        </div>
-                        <p>3.000,00 até 03/27</p>
-                    </div>
-                    <button>...</button>
+        <!-- FAIXA DE BENEFÍCIOS -->
+        <section class="faixa-beneficios">
+
+            <div class="container lista-beneficios">
+
+                <div class="beneficio">
+                    <span>01</span>
+                    <p>Organize seu dinheiro</p>
                 </div>
-                
-                <div class="card meta">
-                    <div class="meta-icone"><img src="./img/Metas/viagem.svg" alt=""></div>
-                    <div class="meta-info">
-                        <h3>Viagem dos Sonhos </h3>
-                        <div class="progresso-linha">
-                        <div class="barra">
-                            <div class="barra-preenchida" style="width: 89%;"></div>
-                        </div>
-                            <span>89%</span>
-                        </div>
-                        <p>5.000,00 até 05/27</p>
-                    </div>
-                    <button>...</button>
+
+                <div class="beneficio">
+                    <span>02</span>
+                    <p>Planeje suas metas</p>
                 </div>
-                
-                <div class="card meta">
-                    <div class="meta-icone"><img src="./img/Metas/imovel.svg" alt=""></div>
-                    <div class="meta-info">
-                        <h3>Investir em um imovel</h3>
-                        <div class="progresso-linha">
-                        <div class="barra">
-                            <div class="barra-preenchida" style="width: 42%;"></div>
-                        </div>
-                            <span>42%</span>
-                        </div>
-                        <p>25.000,00 até 01/28</p>
-                    </div>
-                    <button>...</button>
+
+                <div class="beneficio">
+                    <span>03</span>
+                    <p>Aprenda sobre finanças</p>
                 </div>
-                
+
+                <div class="beneficio">
+                    <span>04</span>
+                    <p>Acompanhe sua evolução</p>
+                </div>
+
             </div>
+
         </section>
 
-        <!-- ========== TELA: FINANÇAS ========== -->
-        <section class="tela" id="financas">
 
-            <header class="topo">
+        <!-- SOBRE O PROJETO -->
+        <section class="secao sobre" id="sobre">
 
-                <div>
+            <div class="container conteudo-sobre">
 
-                    <h1>PAINEL DE RELATÓRIOS</h1>
-                    <p>OUTUBRO 2026</p>
+                <div class="texto-sobre">
+
+                    <span class="etiqueta-secao">CONHEÇA O PROJETO</span>
+
+                    <h2>
+                        Mais que organizar dinheiro.
+                        <span>É aprender a fazer escolhas.</span>
+                    </h2>
+
+                    <p>
+                        O Bolso Jovem é um projeto criado para ajudar
+                        jovens a desenvolverem uma relação mais consciente
+                        com o dinheiro.
+                    </p>
+
+                    <p>
+                        A proposta é reunir ferramentas de organização
+                        financeira e conteúdos educativos em um só lugar,
+                        tornando o aprendizado mais simples e acessível.
+                    </p>
+
+                    <a href="funcionalidades" class="link-saiba-mais">
+                        Conheça nossas funcionalidades
+                        <span>→</span>
+                    </a>
 
                 </div>
 
-            </header>
+                <div class="cartao-sobre">
 
-            <section class="linha1">
-                <div class="card">
-                    <h3>Últimas transações</h3>
-                    <div class="transacao">
-                        <div class="transacao-info">
-                            <img src="./img/ifood.svg" alt="icone ifood" class="icone-transacao">
-                            <div class="transacao-nome-data">
-                                <h2>Ifood</h2>
-                                <p>09.11.2026</p>
-                            </div>
-                        </div>
-                        <p>R$ 130</p>
-                    </div>
+                    <div class="icone-sobre">✦</div>
 
-                    <div class="transacao">
-                        <div class="transacao-info">
-                            <img src="./img/nubank.svg" alt="icone nubank" class="icone-transacao">
-                            <div class="transacao-nome-data">
-                                <h2>NUBANK</h2>
-                                <p>06.11.2026</p>
-                            </div>
-                        </div>
-                        <p>R$ 240</p>
-                    </div>
+                    <h3>O primeiro passo é entender.</h3>
 
-                    <div class="transacao">
-                        <div class="transacao-info">
-                            <img src="./img/spotify.svg" alt="icone spotify" class="icone-transacao">
-                            <div class="transacao-nome-data">
-                                <h2>SPOTIFY</h2>
-                                <p>03.11.2026</p>
-                            </div>
-                        </div>
-                        <p>R$ 12,90</p>
-                    </div>
+                    <p>
+                        Pequenas decisões financeiras podem ajudar
+                        a construir hábitos melhores para o futuro.
+                    </p>
 
-                    <div class="transacao">
-                        <div class="transacao-info">
-                            <img src="./img/marisa.svg" alt="icone ifood" class="icone-transacao">
-                            <div class="transacao-nome-data">
-                                <h2>MARISA</h2>
-                                <p>01.11.2026</p>
-                            </div>
-                        </div>
-                        <p>R$ 360</p>
-                    </div>
+                    <div class="linha-decorativa"></div>
+
+                    <span>
+                        Bolso Jovem — Educação e organização financeira.
+                    </span>
+
                 </div>
-                <div class="card gastos">
-                    
-                    <h3>Gastos por categoria (OUT)</h3>
 
-                    <div class="mini-cards">
+            </div>
+
+        </section>
+
+
+        <!-- FUNCIONALIDADES -->
+        <section class="secao funcionalidades" id="funcionalidades">
+
+            <div class="container">
+
+                <div class="cabecalho-secao">
+
+                    <span class="etiqueta-secao">O QUE VOCÊ ENCONTRA</span>
+
+                    <h2>
+                        Tudo para cuidar melhor
+                        <span>do seu dinheiro.</span>
+                    </h2>
+
+                    <p>
+                        Ferramentas pensadas para facilitar sua organização
+                        e ajudar você a evoluir financeiramente.
+                    </p>
+
+                </div>
+
+
+                <div class="grade-funcionalidades">
+
+                    <article class="cartao-funcionalidade">
+
+                        <h3>Controle financeiro</h3>
+
+                        <p>
+                            Registre suas receitas e despesas,
+                            acompanhe seu saldo e entenda para onde
+                            seu dinheiro está indo.
+                        </p>
+
+                    </article>
+
+
+                    <article class="cartao-funcionalidade">
+
+                        <h3>Metas financeiras</h3>
+
+                        <p>
+                            Defina objetivos, acompanhe seu progresso
+                            e organize suas economias para conquistar
+                            o que deseja.
+                        </p>
+
+                    </article>
+
+
+                    <article class="cartao-funcionalidade">
+
+                        <h3>Educação financeira</h3>
+
+                        <p>
+                            Aprenda conceitos importantes sobre dinheiro,
+                            planejamento e investimentos com explicações
+                            acessíveis.
+                        </p>
+
+                    </article>
+
+
+                    <article class="cartao-funcionalidade">
+
+                        <h3>Simulador financeiro</h3>
+
+                        <p>
+                            Explore possibilidades e compare cenários
+                            para entender como seu dinheiro pode
+                            evoluir ao longo do tempo.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- COMO FUNCIONA -->
+        <section class="secao como-funciona">
+
+            <div class="container">
+
+                <div class="cabecalho-secao">
+
+                    <span class="etiqueta-secao">É MAIS SIMPLES DO QUE PARECE</span>
+
+                    <h2>
+                        Comece com três
+                        <span>passos.</span>
+                    </h2>
+
+                    <p>
+                        Organizar sua vida financeira pode começar
+                        com pequenas atitudes.
+                    </p>
+
+                </div>
+
+
+                <div class="lista-passos">
+
+                    <div class="passo">
+
+                        <div class="numero-passo">01</div>
+
+                        <h3>Crie sua conta</h3>
+
+                        <p>
+                            Faça seu cadastro para acessar
+                            as ferramentas do Bolso Jovem.
+                        </p>
+
+                    </div>
+
+
+                    <div class="passo">
+
+                        <div class="numero-passo">02</div>
+
+                        <h3>Organize suas finanças</h3>
+
+                        <p>
+                            Registre suas movimentações e acompanhe
+                            suas receitas e despesas.
+                        </p>
+
+                    </div>
+
+
+                    <div class="passo">
+
+                        <div class="numero-passo">03</div>
+
+                        <h3>Evolua todos os dias</h3>
+
+                        <p>
+                            Aprenda novos conceitos e desenvolva
+                            hábitos financeiros melhores.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EDUCAÇÃO FINANCEIRA -->
+        <section class="secao aprendizado" id="aprendizado">
+
+            <div class="container conteudo-aprendizado">
+
+                <div class="texto-aprendizado">
+
+                    <span class="etiqueta-secao">
+                        CONHECIMENTO QUE TRANSFORMA
+                    </span>
+
+                    <h2>
+                        Aprender sobre dinheiro
+                        também faz parte
+                        <span>do seu futuro.</span>
+                    </h2>
+
+                    <p>
+                        Não precisa entender tudo de finanças para começar.
+                        O importante é aprender aos poucos, com conteúdos
+                        que explicam cada assunto de forma simples.
+                    </p>
+
+                    <a href="login.html" class="botao botao-dourado">
+                        Quero aprender
+                        <span>→</span>
+                    </a>
+
+                </div>
+
+
+                <div class="lista-conteudos">
+
+                    <div class="item-conteudo">
+
+                        <span class="numero-conteudo">01</span>
+
                         <div>
-                            <img src="./img/Grafico_gastos.svg" alt="Grafico de gastos" class="grafico-gastos">
+                            <h3>Organização financeira</h3>
+                            <p>
+                                Aprenda a controlar receitas, despesas
+                                e seu orçamento.
+                            </p>
                         </div>
-                        <div class="gastos-info">
-                            <div class="gastos-info-dados">
-                                <div>
-                                    <h2>Alimentação:</h2>
-                                    <p>R$ 893</p>
-                                </div>
-                                <div>
-                                    <h2>Transporte:</h2>
-                                    <p>R$ 396</p>
-                                </div>
-                                <div>
-                                    <h2>Lazer:</h2>
-                                    <p>R$ 356,40</p>
-                                </div>
-                                <div>
-                                    <h2>Moradia:</h2>
-                                    <p>R$ 237,50</p>
-                                </div>
-                                <div>
-                                    <h2>Saúde:</h2>
-                                    <p>R$ 197</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="card">
-                    <h3>Alertas inteligentes de despesas</h3> 
-                    <p>⚠️ Alimentação: Gasto acima do planejado. Cuidado!</p>
-                    <p>🔴 Delivery: Seu gasto aumentou este mês!</p>
-                    <p>⚠️ Lazer: Próximo do limite mensal.</p>
-                </div>
-            </section>
 
-            <section class="linha2">
-                <div class="card">
-                    <h3>Histórico Mensal: Entradas x Saídas</h3>
+                        <span class="seta-conteudo">↗</span>
+
+                    </div>
+
+
+                    <div class="item-conteudo">
+
+                        <span class="numero-conteudo">02</span>
+
+                        <div>
+                            <h3>Planejamento e metas</h3>
+                            <p>
+                                Descubra como definir objetivos
+                                e organizar suas economias.
+                            </p>
+                        </div>
+
+                        <span class="seta-conteudo">↗</span>
+
+                    </div>
+
+
+                    <div class="item-conteudo">
+
+                        <span class="numero-conteudo">03</span>
+
+                        <div>
+                            <h3>Introdução aos investimentos</h3>
+                            <p>
+                                Conheça conceitos como rentabilidade,
+                                risco e liquidez.
+                            </p>
+                        </div>
+
+                        <span class="seta-conteudo">↗</span>
+
+                    </div>
+
                 </div>
 
-                <div class="coluna-direita">
-                    <div class="card">
-                        <h3>Evolução de Gastos (OUT)</h3>
-                    </div>
-                    <div class="mini-cards">
-                        <div class="card">
-                            <h3>Meta de Gastos</h3>
-                        </div>
-                        <div class="card">
-                            <h3>Sugestões</h3>
-                            <p>Dica financeira: “Com economias, invista 150 no tesouro direto”.</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
+            </div>
+
         </section>
 
-        <!-- ========== TELA: INVESTIMENTOS ========== -->
-        <section class="tela" id="investimentos">
-            <header class="topo">
-                    <div>
 
-                    <h1>Simulador de investimentos</h1>
-                    <p>Descubra como seu dinheiro pode crescer.</p>
+        <!-- SEGURANÇA -->
+        <section class="secao seguranca">
 
-                    </div>
-            </header>
+            <div class="container conteudo-seguranca">
 
-            <div class="abas">
-                <button>Para você</button>
-                <button>Renda fixa</button>
-                <button>Diversifique</button>
-            </div>
+                <div class="icone-seguranca">⌑</div>
 
-            <div class="produtos">
+                <div class="texto-seguranca">
 
-                <div class="card produto">
-                    <span class="etiqueta1">Isento de IR</span>
-                    <h3>LCA | DI 8 MESES</h3>
-                    <p class="risco-baixo">Risco baixo</p>
+                    <span class="etiqueta-secao">PRIVACIDADE IMPORTA</span>
 
-                    <div class="produto-linha">
-                        <span>Aplicação mínima</span>
-                        <span>R$ 1.000,00</span>
-                    </div>
+                    <h2>
+                        Seus dados merecem
+                        <span>cuidado e proteção.</span>
+                    </h2>
 
-                    <div class="produto-linha">
-                        <span>Resgate</span>
-                        <span>D+240</span>
-                    </div>
+                    <p>
+                        Estamos construindo o Bolso Jovem com atenção
+                        à privacidade, ao tratamento responsável dos
+                        dados e à segurança das informações dos usuários. Lembrando que o Bolso Jovem é um simulador / ficticio.
+                    </p>
 
-                    <div class="produto-linha">
-                        <span>Rentabilidade</span>
-                        <span class="positivo">86,50% CDI</span>
-                    </div>
-                </div>
-
-                <div class="card produto">
-                    <span class="etiqueta2">Reserva de Emergência</span>
-                    <h3>CDB | DI Santander</h3>
-                    <p class="risco-baixo">Risco baixo</p>
-
-                    <div class="produto-linha">
-                        <span>Aplicação mínima</span>
-                        <span>R$ 1,00</span>
-                    </div>
-
-                    <div class="produto-linha">
-                        <span>Resgate</span>
-                        <span>A qualquer momento</span>
-                    </div>
-
-                    <div class="produto-linha">
-                        <span>Rentabilidade</span>
-                        <span class="positivo">100% CDI</span>
-                    </div>
-                </div>
-
-                <div class="card produto">
-                    <span class="etiqueta3">Renda Fixa DI</span>
-                    <h3>FUNDO | Premium DI </h3>
-                    <p class="risco-baixo">Risco baixo</p>
-
-                    <div class="produto-linha">
-                        <span>Aplicação mínima</span>
-                        <span>R$ 1,00</span>
-                    </div>
-
-                    <div class="produto-linha">
-                        <span>Resgate</span>
-                        <span>A qualquer momento</span>
-                    </div>
-
-                    <div class="produto-linha">
-                        <span>Rentabilidade</span>
-                        <span class="positivo">14,62% CDI</span>
-                    </div>
                 </div>
 
             </div>
 
-            <div class="linha-investimentos">
-
-                <div class="card resumo-carteira">
-
-                    <h2>Resumo da carteira</h2>
-                    <h3 class="positivo">R$ 1.250,00</h3>
-
-                    <div class="carteira-grafico">
-
-                        <div class="pizza"></div>
-
-                        <div class="legenda">
-
-                            <p><span class="cor-legenda renda-fixa"></span> Renda fixa: 75%</p>
-
-                            <p><span class="cor-legenda reserva"></span> Reserva: 25%</p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <div class="card dicas-rapidas">
-
-                    <h2>Dicas rápidas</h2>
-
-                    <div class="mini-cards">
-
-                        <div class="card">
-
-                            <h2>Dica #1</h2>
-                            <p>Comece sua reserva de emergência com apenas R$ 1,00 em CDB com liquidez diária! </p>
-
-                        </div>
-
-                        <div class="card">
-
-                            <h2>Dica #2</h2>
-                            <p>A constância nos aportes é mais importante que o valor inicial. Invista todo mês! </p>
-
-                        </div>
-
-                    </div>
-                    
-                </div>
-
-            </div>
         </section>
 
-        <!-- ========== TELA: EDUCAÇÃO ========== -->
-        <section class="tela" id="educacao">
-            <header class="topo">
-                <div>
-                    <h1>Aprenda sobre dinheiro</h1>
-                    <p>Conhecimento é o primeiro passo para uma vida financeira saudavel.</p>
-                </div>
-            </header>
-            <div class="modulos">
-                <div class="card">
-                    <div class="modulo-icone">📖</div>
-                    <h3>Conceitos básicos</h3>
-                    <p>Entenda o que é orçamento,juros e inflação</p>
-                    <button>Acessar</button>
-                </div>
-                
-                <div class="card">
-                    <div class="modulo-icone">🧮</div>
-                    <h3>Simulador</h3>
-                    <p>Teste na pratica o que aprendeu</p>
-                    <button>Acessar</button>
-                </div>
-                
-                <div class="card">
-                    <div class="modulo-icone">🏆</div>
-                    <h3>Desafios</h3>
-                    <p>Responda perguntas e desenvolva seus conhecimentos</p>
-                    <button>Acessar</button>
-                </div>
-            </div>
 
-            <div class="card jornada">
-                <div>
-                    <h2>Sua jornada de aprendizado</h2>
-                    <div class="progresso-linha">
-                        <div class="barra">
-                            <div class="barra-preenchida" style="width: 60%;"></div>
-                        </div>
-                            <span>60%</span>
-                    </div>
-                    <p>Continue sua jornada!</p>
+        <!-- PERGUNTAS FREQUENTES -->
+        <section class="secao perguntas" id="faq">
+
+            <div class="container conteudo-perguntas">
+
+                <div class="cabecalho-perguntas">
+
+                    <span class="etiqueta-secao">FICOU COM DÚVIDAS?</span>
+
+                    <h2>
+                        Perguntas
+                        <span>frequentes.</span>
+                    </h2>
+
+                    <p>
+                        Algumas respostas para você conhecer
+                        melhor o Bolso Jovem.
+                    </p>
 
                 </div>
-                <span>🎓</span>
+
+
+                <div class="lista-perguntas">
+
+                    <details class="pergunta">
+
+                        <summary>
+                            O Bolso Jovem é gratuito?
+                            <span>+</span>
+                        </summary>
+
+                        <p>
+                            A proposta do projeto é oferecer ferramentas
+                            de organização e educação financeira de forma
+                            acessível. Consulte as condições disponíveis
+                            na plataforma.
+                        </p>
+
+                    </details>
+
+
+                    <details class="pergunta">
+
+                        <summary>
+                            Preciso entender de finanças para usar?
+                            <span>+</span>
+                        </summary>
+
+                        <p>
+                            Não! O projeto foi pensado para quem está
+                            começando e quer aprender a cuidar melhor
+                            do próprio dinheiro.
+                        </p>
+
+                    </details>
+
+
+                    <details class="pergunta">
+
+                        <summary>
+                            Posso acessar pelo celular?
+                            <span>+</span>
+                        </summary>
+
+                        <p>
+                            A página e a plataforma estão sendo
+                            desenvolvidas para se adaptar a diferentes
+                            tamanhos de tela, incluindo celulares,
+                            tablets e computadores.
+                        </p>
+
+                    </details>
+
+
+                    <details class="pergunta">
+
+                        <summary>
+                            O simulador realiza investimentos reais?
+                            <span>+</span>
+                        </summary>
+
+                        <p>
+                            Não. O simulador tem finalidade educativa.
+                            Ele permite explorar cenários hipotéticos,
+                            sem realizar aplicações ou movimentações
+                            financeiras reais.
+                        </p>
+
+                    </details>
+
+                </div>
+
             </div>
+
         </section>
 
-        <!-- ========== TELA: CONFIGURAÇÕES ========== -->
-        <section class="tela" id="configuracoes">
-            <div class="config-opcoes">
-                <header>
 
-                    <h1>Configurações</h1>
-                    <p>Personalize sua experiência no Bolso Jovem.</p>
+        <!-- CHAMADA FINAL -->
+        <section class="chamada-final">
 
-                </header>
+            <div class="container conteudo-chamada">
 
-                <div class="aparencia">
-                    <h2>Aparência</h2>
+                <span class="etiqueta">
+                    SEU FUTURO COMEÇA COM UMA ESCOLHA
+                </span>
 
-                    <div class="temas">
+                <h2>
+                    Dê o primeiro passo
+                    para cuidar do seu dinheiro.
+                </h2>
 
-                        <h3>Tema</h3>
+                <p>
+                    Comece hoje a construir uma relação mais consciente
+                    com suas finanças.
+                </p>
 
-                        <label><input type="radio" name="tema" checked> Escuro</label>
-                        <label><input type="radio" name="tema"> Claro</label>
-                        <label><input type="radio" name="tema"> Automatico</label>
+                <a href="cadastro.html" class="botao botao-preto">
+                    Criar minha conta
+                    <span>→</span>
+                </a>
 
-                    </div>
-
-                    <div class="tamanhos-textos">
-
-                        <h3>Tamanho do texto</h3>
-
-                        <label><input type="radio" name="tamanho-texto" checked>Padrão</label>
-                        <label><input type="radio" name="tamanho-texto">Médio</label>
-                        <label><input type="radio" name="tamanho-texto">Grande</label>
-
-                    </div>
-
-                </div>
-
-                <div class="reduzir-animacoes">
-                    <h3>Reduzir animação</h3>
-
-                    <input type="checkbox">
-
-                </div>
-
-                <div class="conta">
-
-                    <h2>Conta</h2>
-
-                    <button>Alterar perfil</button>
-
-                    <button>Sair da conta</button>
-
-                </div>
             </div>
 
-            <aside class="card sobre">
-                <img src="./img/Navbar/logo_configuracoes.svg" alt="Bolso Jovem">
-                <h3>Sobre o Bolso Jovem</h3>
-                <p>Aprenda, organize e conquiste seus objetivos financeiros.</p>
-                <p>Versão 1.0.0</p>
-            </aside>
-
-
         </section>
+
     </main>
 
-    <script src="./src/script.js"></script>
-</body>
-</html>
 
-<h1>tche tche</h1>
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+
+        <div class="container">
+
+            <div class="conteudo-rodape">
+
+                <div class="apresentacao-rodape">
+
+                    <a href="./porquinho.png" class="logo-site logo-rodape">
+                        <span class="simbolo-logo"></span>
+                        <span>Bolso <strong>Jovem</strong></span>
+                    </a>
+
+                    <p>
+                        Organização financeira e conhecimento
+                        para construir um futuro melhor.
+                    </p>
+
+                </div>
+
+
+                <div class="coluna-rodape">
+
+                    <h3>Plataforma</h3>
+
+                    <a href="#sobre">Sobre nós</a>
+                    <a href="#funcionalidades">Funcionalidades</a>
+                    <a href="#aprendizado">Aprendizado</a>
+
+                </div>
+
+
+                <div class="coluna-rodape">
+
+                    <h3>Acesso</h3>
+
+                    <a href="login.html">Entrar</a>
+                    <a href="cadastro.html">Criar conta</a>
+                    <a href="#faq">Perguntas frequentes</a>
+
+                </div>
+
+
+                <div class="coluna-rodape">
+
+                    <h3>Informações</h3>
+
+                    <a href="#faq">Privacidade</a>
+                    <a href="#faq">Segurança</a>
+                    <a href="#inicio">Voltar ao topo ↑</a>
+
+                </div>
+
+            </div>
+
+
+            <div class="final-rodape">
+
+                <p>
+                    © 2026 Bolso Jovem. Todos os direitos reservados.
+                </p>
+
+                <span>
+                    Feito para aprender, organizar e evoluir.
+                </span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

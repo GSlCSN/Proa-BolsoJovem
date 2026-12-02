@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Datatype&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 /* ==========================================================
-   1. VARIÁVEIS DE COR
+1. VARIÁVEIS DE COR
    ========================================================== */
 :root {
     --cor-fundo: #121212;
@@ -29,8 +29,14 @@
 
 
 /* ==========================================================
-   2. BASE
+2. BASE
    ========================================================== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
     background-color: var(--cor-fundo);
@@ -48,7 +54,7 @@ main {
 
 
 /* ==========================================================
-   3. NAVBAR
+3. NAVBAR
    ========================================================== */
 .navbar {
     background-color: var(--cor-navbar);
@@ -118,13 +124,13 @@ main {
 }
 
 /* ==========================================================
-   4. PEÇAS REUTILIZADAS (usadas em várias telas)
+4. PEÇAS REUTILIZADAS (usadas em várias telas)
    ========================================================== */
 
 /* Troca de telas */
 .tela {
     display: none;
-    padding: 20px 40px;
+    padding: 28px 40px 24px;
 }
 
 .tela.ativa {
@@ -140,9 +146,13 @@ main {
     align-items: center;
 }
 
+.topo h1,
+.topo p {
+    margin: 0;
+}
+
 .topo p {
     color: var(--cor-dashboard);
-
 }
 
 /* Card padrão */
@@ -168,7 +178,7 @@ main {
 
 
 /* ==========================================================
-   5. TELA INÍCIO
+5. TELA INÍCIO
    ========================================================== */
 
 /* --- Sino de notificação --- */
@@ -270,17 +280,19 @@ main {
 
 
 /* ==========================================================
-   6. TELA FINANÇAS
+6. TELA FINANÇAS
    ========================================================== */
 .linha1 {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: minmax(250px, 1fr) minmax(280px, 1.15fr) minmax(260px, 1.1fr);
     gap: 20px;
+    align-items: stretch;
 }
 
 .linha1 .card {
     border: 1px solid var(--cor-dashboard);
-    max-height: 382px;
+    min-width: 0;
+    overflow: hidden;
 }
 
 .linha2 {
@@ -312,48 +324,59 @@ main {
 
 .transacao {
     justify-content: space-between;
+    gap: 14px;
+    padding: 6px 0;
 }
 
 .transacao-info {
-    gap: 19px;
+    gap: 14px;
+    min-width: 0;
 }
 
 .transacao p {
-    font-size: 20px;
+    font-size: 18px;
     font-weight: bold;
+    margin: 0;
+    white-space: nowrap;
 }
 
 .transacao-nome-data p,
 .transacao-nome-data h2 {
-    margin: 5%;
+    margin: 2px 0;
+}
+
+.transacao-nome-data h2 {
+    font-size: 16px;
 }
 
 .transacao-nome-data p {
-    font-size: 10px;
+    font-size: 11px;
 }
 
 .icone-transacao {
-    width: 50px;
-    height: 50px;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
 }
 
 .gastos {
-    display: grid;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
 }
 
 .gastos .mini-cards {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-columns: 105px minmax(0, 1fr);
     align-items: center;
-    gap: 16px;
+    gap: 14px;
     margin: 0;
-    justify-content: space-between;
 }
 
 .grafico-gastos {
     display: block;
-    width: 100%;
-    max-width: 280px;
+    width: 500px;
+    max-width: 150px;
     height: auto;
 }
 
@@ -361,17 +384,86 @@ main {
     min-width: 0;
 }
 
+.gastos-info-dados > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    padding: 4px 0;
+}
+
 .gastos-info-dados h2,
 .gastos-info-dados p {
-    margin: 4px 0;
+    margin: 0;
+    font-size: 14px;
+}
+
+.gastos-info-dados p {
+    white-space: nowrap;
+    font-weight: 500;
 }
 
 .linha1 .card h3 {
-    font-size: 24px;
+    font-size: 20px;
+    margin: 0 0 12px;
+}
+
+.alerta {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.alerta > div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.alerta > div:first-child h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.alerta img {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    object-fit: contain;
+}
+
+.alerta p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.35;
+}
+
+.Circulo-delivery {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+}
+
+.Circulo-delivery img:first-child {
+    width: 24px;
+    height: 24px;
+}
+
+.Circulo-delivery img:last-child {
+    position: absolute;
+    top: -2px;
+    right: -2px;
+    width: 10px;
+    height: 10px;
 }
 
 /* ==========================================================
-   7. TELA METAS
+7. TELA METAS
    ========================================================== */
 .meta {
     display: grid;
@@ -396,12 +488,12 @@ main {
 }
 
 /* ==========================================================
-   8. TELA INVESTIMENTOS
+8. TELA INVESTIMENTOS
    ========================================================== */
 
 .abas {
     display: flex;
-    flex: 1fr 1fr 1fr;
+    flex-wrap: wrap;
     gap: 20px;
     justify-content: center;
 }
@@ -414,7 +506,7 @@ main {
 
 .produto-linha {
     display: flex;
-    align-content: space-between;
+    justify-content: space-between;
 }
 
 .etiqueta1 {
@@ -441,7 +533,7 @@ main {
     gap: 20px;
 }
 
-.linha-investimentos .resumo-carteira{
+.linha-investimentos .resumo-carteira {
     background-color: var(--cor-fundo-cards-escuro);
 }
 
@@ -451,11 +543,14 @@ main {
     gap: 100px;
 }
 
-.cor-legenda {
-    display: inline-block;
-    width: 16px;
-    height: 16px;
-    border-radius: 3px;
+.pizza {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background: conic-gradient(
+        var(--cor-renda-fixa) 0% 75%,
+        var(--cor-reserva-emergencia) 75% 100%
+    );
 }
 
 .cor-legenda {
@@ -479,7 +574,7 @@ main {
     gap: 20px;
 }
 
-.dicas-rapidas h2{
+.dicas-rapidas h2 {
     align-items: center;
 }
 
@@ -488,7 +583,7 @@ main {
 }
 
 /* ==========================================================
-   9. TELA EDUCACIONAL
+9. TELA EDUCACIONAL
    ========================================================== */
 
 .modulos {
@@ -510,7 +605,7 @@ main {
 }
 
 /* ==========================================================
-   10. TELA CONFIGURAÇÂO
+10. TELA CONFIGURAÇÃO
    ========================================================== */
 
 #configuracoes.ativa {
@@ -536,10 +631,8 @@ main {
 }
 
 /* ==========================================================
-   11. LOGIN E CADASTRO
+11. LOGIN E CADASTRO
    ========================================================== */
-
-
 body.deslogado .navbar,
 body.deslogado main {
     display: none;
@@ -556,7 +649,6 @@ body.deslogado .acesso {
     background-color: var(--cor-fundo);
 }
 
-/* --- Coluna esquerda (marca) --- */
 .acesso-marca {
     background-color: var(--cor-fundo);
     display: flex;
@@ -564,11 +656,10 @@ body.deslogado .acesso {
     justify-content: center;
     gap: 22px;
     padding: 100px 50px 40px;
-    position: relative;   /* referência para os triângulos */
-    overflow: hidden;     /* corta o que passar da coluna */
+    position: relative;
+    overflow: hidden;
 }
 
-/* Triângulos dourados dos cantos */
 .acesso-marca::before,
 .acesso-marca::after {
     content: "";
@@ -581,10 +672,10 @@ body.deslogado .acesso {
     width: 260px;
     height: 170px;
     background:
-        linear-gradient(135deg,                     /* camada de cima: dourado */
+        linear-gradient(135deg,
             var(--cor-dourado-login-cadastro) 0 36%,
             transparent 36%),
-        linear-gradient(135deg,                     /* embaixo: faixa clara, mais baixinha */
+        linear-gradient(135deg,
             transparent 0 41%,
             var(--cor-dourado-claro) 41% 66%,
             transparent 66%) top left / 100% 105px no-repeat;
@@ -595,18 +686,17 @@ body.deslogado .acesso {
     width: 270px;
     height: 260px;
     background:
-        linear-gradient(45deg,                      /* camada de cima: dourado */
+        linear-gradient(45deg,
             var(--cor-dourado-login-cadastro) 0 28%,
             transparent 28%),
-        linear-gradient(21deg,                      /* meio: dourado queimado */
+        linear-gradient(21deg,
             var(--cor-dourado-queimado) 0 28%,
             transparent 28%),
-        linear-gradient(45deg,                      /* embaixo: dourado claro */
+        linear-gradient(45deg,
             var(--cor-dourado-claro) 0 48%,
             transparent 48%);
 }
 
-/* Conteúdo fica na frente dos triângulos */
 .acesso-marca > * {
     position: relative;
     z-index: 1;
@@ -652,7 +742,7 @@ body.deslogado .acesso {
     display: flex;
     align-items: center;
     gap: 20px;
-    max-width: 190px;     /* força o texto a quebrar em 2 linhas */
+    max-width: 190px;
     font-size: 15px;
     font-weight: 500;
     line-height: 1.2;
@@ -670,7 +760,6 @@ body.deslogado .acesso {
     margin: 10px 0 0 25px;
 }
 
-/* --- Coluna direita (card do formulário) --- */
 .tela-acesso {
     display: none;
 }
@@ -701,7 +790,6 @@ body.deslogado .acesso {
     margin: 0 0 20px;
 }
 
-/* Formulário, botões e rodapé com a mesma largura */
 .tela-acesso form,
 .botao-entrar-google,
 .divisor,
@@ -716,52 +804,11 @@ body.deslogado .acesso {
     gap: 28px;
 }
 
-@media (max-width: 1050px) {
-    main { margin-left: 250px; }
-    .navbar { width: 230px; }
-    .tela { padding: 20px; }
-    .cards-baixo, .linha1, .linha2, .linha-investimentos { grid-template-columns: 1fr 1fr; }
-    .produtos { grid-template-columns: 1fr 1fr; }
-    .carteira-grafico { gap: 30px; }
-}
-
-@media (max-width: 700px) {
-    body.deslogado .acesso { grid-template-columns: 1fr; }
-    .acesso-marca { display: none; }
-    .tela-acesso.ativa { padding: 32px 20px; min-height: 100vh; box-sizing: border-box; }
-    .tela-acesso h1 { font-size: 30px; }
-    .descricao-texto { font-size: 16px; }
-
-    .navbar {
-        width: 100%; height: auto; position: sticky; top: 0; z-index: 5;
-        flex-direction: row; align-items: center; overflow-x: auto;
-    }
-    .navbar .logo { width: 72px; margin: 8px; }
-    .navbar .navlinks { display: flex; margin: 0; }
-    .navlinks a { padding: 10px; font-size: 0; }
-    .navlinks img { width: 22px; }
-    .navlinks a.ativa { width: auto; }
-    .usuario { margin: 0 8px 0 auto; padding: 8px; }
-    .usuario span { display: none; }
-    main { margin-left: 0; }
-    .tela { padding: 16px; }
-    .resumo-periodo { padding: 20px; }
-    .saldo-grafico { display: none; }
-    .cards-baixo, .linha1, .linha2, .linha2 .mini-cards,
-    .produtos, .linha-investimentos, .dicas-rapidas .mini-cards,
-    .modulos, #configuracoes.ativa { grid-template-columns: 1fr; }
-    .abas { flex-wrap: wrap; }
-    .meta { gap: 12px; }
-    .meta-icone img { width: 52px; }
-    .temas, .tamanhos-textos { flex-wrap: wrap; }
-}
-
 .campo {
     display: flex;
     align-items: center;
     gap: 20px;
     height: 72px;
-    box-sizing: border-box;
     background-color: var(--cor-fundo-cards);
     border: 1.5px solid var(--cor-dourado-login-cadastro);
     border-radius: 10px;
@@ -796,7 +843,6 @@ body.deslogado .acesso {
     cursor: pointer;
 }
 
-/* --- Lembrar de mim / Esqueceu a senha --- */
 .lembrar {
     display: flex;
     justify-content: space-between;
@@ -854,7 +900,6 @@ body.deslogado .acesso {
     margin-right: 12px;
 }
 
-/* --- Mensagem de erro (some quando está vazia) --- */
 #erro-login,
 #erro-cadastro {
     color: var(--cor-erro);
@@ -866,7 +911,6 @@ body.deslogado .acesso {
     display: none;
 }
 
-/* --- Botões --- */
 .botao-entrar {
     width: 100%;
     height: 72px;
@@ -908,7 +952,6 @@ body.deslogado .acesso {
     margin: 0;
 }
 
-/* --- Divisor "ou" com linhas dos lados --- */
 .divisor {
     display: flex;
     align-items: center;
@@ -926,7 +969,6 @@ body.deslogado .acesso {
     background-color: var(--cor-divisor);
 }
 
-/* --- Rodapé do card --- */
 .final-pagina {
     display: flex;
     justify-content: center;
@@ -946,10 +988,6 @@ body.deslogado .acesso {
     color: var(--cor-dashboard);
 }
 
-/* --- Cadastro: diferenças em relação ao login --- */
-
-/* :has() = "que tem dentro". Quando o cadastro está ativo,
-   a coluna da esquerda muda de cor */
 .acesso:has(#cadastro.ativa),
 .acesso:has(#cadastro.ativa) .acesso-marca {
     background-color: var(--cor-fundo);
@@ -1005,4 +1043,147 @@ body.deslogado .acesso {
 #cadastro .comunicacoes label {
     max-width: 330px;
     line-height: 1.3;
+}
+
+/* ==========================================================
+12. RESPONSIVIDADE
+   ========================================================== */
+@media (max-width: 1050px) {
+    main {
+        margin-left: 250px;
+    }
+
+    .navbar {
+        width: 230px;
+    }
+
+    .tela {
+        padding: 20px;
+    }
+
+    .cards-baixo,
+    .linha1,
+    .linha2,
+    .linha-investimentos {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .produtos {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .carteira-grafico {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 700px) {
+    body.deslogado .acesso {
+        grid-template-columns: 1fr;
+    }
+
+    .acesso-marca {
+        display: none;
+    }
+
+    .tela-acesso.ativa {
+        padding: 32px 20px;
+        min-height: 100vh;
+    }
+
+    .tela-acesso h1 {
+        font-size: 30px;
+    }
+
+    .descricao-texto {
+        font-size: 16px;
+    }
+
+    .navbar {
+        width: 100%;
+        height: auto;
+        position: sticky;
+        top: 0;
+        z-index: 5;
+        flex-direction: row;
+        align-items: center;
+        overflow-x: auto;
+    }
+
+    .navbar .logo {
+        width: 72px;
+        margin: 8px;
+    }
+
+    .navbar .navlinks {
+        display: flex;
+        margin: 0;
+    }
+
+    .navlinks a {
+        padding: 10px;
+        font-size: 0;
+    }
+
+    .navlinks img {
+        width: 22px;
+    }
+
+    .navlinks a.ativa {
+        width: auto;
+    }
+
+    .usuario {
+        margin: 0 8px 0 auto;
+        padding: 8px;
+    }
+
+    .usuario span {
+        display: none;
+    }
+
+    main {
+        margin-left: 0;
+    }
+
+    .tela {
+        padding: 16px;
+    }
+
+    .resumo-periodo {
+        padding: 20px;
+    }
+
+    .saldo-grafico {
+        display: none;
+    }
+
+    .cards-baixo,
+    .linha1,
+    .linha2,
+    .linha2 .mini-cards,
+    .produtos,
+    .linha-investimentos,
+    .dicas-rapidas .mini-cards,
+    .modulos,
+    #configuracoes.ativa {
+        grid-template-columns: 1fr;
+    }
+
+    .abas {
+        flex-wrap: wrap;
+    }
+
+    .meta {
+        gap: 12px;
+    }
+
+    .meta-icone img {
+        width: 52px;
+    }
+
+    .temas,
+    .tamanhos-textos {
+        flex-wrap: wrap;
+    }
 }

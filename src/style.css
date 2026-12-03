@@ -534,6 +534,9 @@ main {
     flex-direction: column;
     align-items: center;
 }
+ 
+
+
 
 /* ==========================================================
    11. LOGIN E CADASTRO
@@ -1005,4 +1008,10 @@ body.deslogado .acesso {
 #cadastro .comunicacoes label {
     max-width: 330px;
     line-height: 1.3;
+}
+
+.botao-educacional {
+    background-color: #423821;
+    border-radius: 30px;
+    height: 35px;
 }

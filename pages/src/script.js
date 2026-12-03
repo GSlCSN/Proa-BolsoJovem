@@ -29,7 +29,7 @@ document.querySelectorAll(".ver-senha").forEach((botao) => {
         const imagem = botao.querySelector("img");
         const mostrar = input.type === "password";
         input.type = mostrar ? "text" : "password";
-        imagem.src = mostrar ? "./img/Login-Cadastro/olho_aberto.svg" : "./img/Login-Cadastro/olho_fechado.svg";
+        imagem.src = mostrar ? "../img/Login-Cadastro/olho_aberto.svg" : "../img/Login-Cadastro/olho_fechado.svg";
         imagem.alt = mostrar ? "Ocultar senha" : "Mostrar senha";
         botao.setAttribute("aria-label", imagem.alt);
     });
@@ -105,7 +105,7 @@ botaoSaldo?.addEventListener("click", () => {
     const oculto = valor.dataset.oculto !== "false";
     valor.dataset.oculto = String(!oculto);
     valor.firstChild.textContent = oculto ? "R$ 1.250,00 " : "R$ ****,** ";
-    botaoSaldo.querySelector("img").src = oculto ? "./img/Login-Cadastro/olho_aberto.svg" : "./img/Login-Cadastro/olho_fechado.svg";
+    botaoSaldo.querySelector("img").src = oculto ? "../img/Login-Cadastro/olho_aberto.svg" : "../img/Login-Cadastro/olho_fechado.svg";
 });
 
 try {
@@ -114,3 +114,4 @@ try {
 } catch {
     localStorage.removeItem("usuarioAtual");
 }
+

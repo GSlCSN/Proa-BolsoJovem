@@ -194,14 +194,15 @@ main {
     background-color: var(--cor-dashboard);
     border-radius: 20px;
     padding: 30px;
+    height: 280px;
 }
 
 .saldo-titulo {
-    font-size: 24px;
+    font-size: 34px;
 }
 
 .saldo-valor {
-    font-size: 32px;
+    font-size: 42px;
     font-weight: bold;
 }
 
@@ -209,27 +210,34 @@ main {
     background: none;
     border: none;
     cursor: pointer;
-    font-size: 20px;
+    font-size: 30px;
     color: black;
 }
 
 .saldo-valor button img {
-    width: 24px;
+    width: 34px;
 }
 
 .saldo-grafico img {
-    width: 350px;
+    width: 550px;
+    margin-right: 40px;
+}
+
+.saldo-info p {
+    font-size: 22px;
 }
 
 .positivo {
     color: var(--cor-verde-positivo);
+    font-weight: bold;
 }
 
 /* --- Atalhos --- */
 .atalhos {
     display: flex;
     justify-content: space-around;
-    border: 1px solid var(--cor-link-ativo);
+    align-items: center;
+    border: 3px solid var(--cor-dashboard);
     background-color: var(--cor-cards);
 }
 
@@ -237,12 +245,26 @@ main {
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
+    height: 239px;
+}
+
+.atalho-icone {
+    border: 2px solid var(--cor-dashboard);
+    padding: 20px;
+    border-radius: 10px;
 }
 
 .atalho-icone img {
     width: 80px;
     height: 80px;
-    display: flex;
+    display: block;
+}
+
+.atalho p {
+    font-size: 22px;
+    padding: 0;
+    gap: 0;
 }
 
 /* --- Cards de baixo (progresso + dica) --- */
@@ -253,8 +275,30 @@ main {
 }
 
 .progresso {
+    background-color: var(--cor-cards);
     display: flex;
     flex-direction: column;
+    height: 239px;
+    justify-content: center;
+}
+
+.comeco-card-progresso {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.comeco-card-progresso p {
+    margin: 0;
+    font-size: 30px;
+    margin-bottom: 50px;
+}
+
+.comeco-card-progresso a {
+    margin: 0;
+    font-size: 30px;
+    margin-bottom: 50px;
 }
 
 .progresso a {
@@ -282,9 +326,10 @@ main {
 /* ==========================================================
 6. TELA FINANÇAS
    ========================================================== */
+
 .linha1 {
     display: grid;
-    grid-template-columns: minmax(250px, 1fr) minmax(280px, 1.15fr) minmax(260px, 1.1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 20px;
     align-items: stretch;
 }
@@ -293,27 +338,49 @@ main {
     border: 1px solid var(--cor-dashboard);
     min-width: 0;
     overflow: hidden;
+    min-height: 195px;
 }
+
+.linha1 .card h3 {
+    font-size: 50px;
+}
+
+.linha1 .card h2 {
+    font-size: 20px;
+}
+
 
 .linha2 {
     display: grid;
     grid-template-columns: 1.2fr 1fr;
-    gap: 20px;
+    gap: 18px;
+    align-items: stretch;
 }
 
-.linha2 .card {
+.linha2 > .card {
     border: 1px solid var(--cor-dashboard);
+    min-width: 0;
+    min-height: 244px;
 }
 
 .coluna-direita {
     display: grid;
-    gap: 20px;
+    grid-template-rows: 0.8fr 1.2fr;
+    gap: 16px;
+    min-width: 0;
 }
 
 .linha2 .mini-cards {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 20px;
+    gap: 16px;
+    min-width: 0;
+}
+
+.coluna-direita > .card,
+.linha2 .mini-cards > .card {
+    border: 1px solid var(--cor-dashboard);
+    min-width: 0;
 }
 
 .transacao,
@@ -324,8 +391,9 @@ main {
 
 .transacao {
     justify-content: space-between;
-    gap: 14px;
+    gap: 20px;
     padding: 6px 0;
+    border-top: 2px solid var(--cor-texto);
 }
 
 .transacao-info {
@@ -346,65 +414,77 @@ main {
 }
 
 .transacao-nome-data h2 {
-    font-size: 16px;
+    font-size: 20px;
+    font-weight: bold;
 }
 
 .transacao-nome-data p {
     font-size: 11px;
+    font-weight: bold;
 }
 
 .icone-transacao {
-    width: 44px;
-    height: 44px;
+    width: 50px;
+    height: 50px;
     flex-shrink: 0;
 }
+
 
 .gastos {
     display: flex;
     flex-direction: column;
     gap: 12px;
+    min-width: 0;
 }
 
 .gastos .mini-cards {
     display: grid;
-    grid-template-columns: 105px minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
     align-items: center;
-    gap: 14px;
+    gap: 10px;
     margin: 0;
+}
+
+.gastos .mini-cards > div:first-child {
+    min-width: 0;
 }
 
 .grafico-gastos {
     display: block;
-    width: 500px;
-    max-width: 150px;
+    width: 100%;
+    max-width: 330px;
     height: auto;
 }
 
 .gastos-info {
     min-width: 0;
+    gap: 20px;
 }
 
 .gastos-info-dados > div {
-    display: flex;
+    display: flex;  
+    flex-direction: column;
+    gap: 2px;
+    padding: 3px 0;
     justify-content: space-between;
-    align-items: baseline;
-    gap: 8px;
-    padding: 4px 0;
 }
 
 .gastos-info-dados h2,
 .gastos-info-dados p {
     margin: 0;
-    font-size: 14px;
+}
+
+.gastos-info-dados h2 {
+    font-size: 600;
 }
 
 .gastos-info-dados p {
-    white-space: nowrap;
     font-weight: 500;
+    white-space: nowrap;
 }
 
 .linha1 .card h3 {
-    font-size: 20px;
+    font-size: 30px;
     margin: 0 0 12px;
 }
 

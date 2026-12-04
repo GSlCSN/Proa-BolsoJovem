@@ -105,7 +105,7 @@ botaoSaldo?.addEventListener("click", () => {
     const oculto = valor.dataset.oculto !== "false";
     valor.dataset.oculto = String(!oculto);
     valor.firstChild.textContent = oculto ? "R$ 1.250,00 " : "R$ ****,** ";
-    botaoSaldo.querySelector("img").src = oculto ? "../img/Login-Cadastro/olho_aberto.svg" : "../img/Login-Cadastro/olho_fechado.svg";
+    botaoSaldo.querySelector("img").src = oculto ? "./img/Inicio/olho_aberto.svg" : "./img/Inicio/olho_fechado.svg";
 });
 
 try {

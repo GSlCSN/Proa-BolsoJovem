@@ -160,6 +160,7 @@ main {
     background-color: var(--cor-fundo-cards);
     padding: 15px;
     border-radius: 12px;
+    border: 1px solid var(--cor-dashboard);
 }
 
 /* Barra de progresso */
@@ -237,8 +238,9 @@ main {
     display: flex;
     justify-content: space-around;
     align-items: center;
-    border: 3px solid var(--cor-dashboard);
-    background-color: var(--cor-cards);
+    border: 2px solid var(--cor-dashboard);
+    background-color: var(--cor-fundo-cards);
+    border-radius: 12px;
 }
 
 .atalho {
@@ -275,7 +277,7 @@ main {
 }
 
 .progresso {
-    background-color: var(--cor-cards);
+    background-color: var(--cor-fundo-cards);
     display: flex;
     flex-direction: column;
     height: 239px;
@@ -659,7 +661,7 @@ main {
 }
 
 .mini-cards .card {
-    background-color: var(--cor-fundo-cards-escuro);
+    background-color: var(--cor-fundo-cards);
 }
 
 /* ==========================================================
@@ -680,9 +682,37 @@ main {
 
 .jornada {
     display: flex;
-    align-content: space-between;
+    justify-content: space-between;
     align-items: center;
+    padding: 25px 20px;
 }
+
+.jornada > div {
+    flex: 1;
+}
+
+.jornada h2{
+    margin-top: -15px;
+    margin-bottom: 40px;
+}
+
+.jornada p{
+    margin-top: 20px;
+}
+
+.modulo-icone img{
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+
+.jornada img {
+    width: 280px;
+    height: auto;
+    object-fit: contain;
+}
+
+
 
 /* ==========================================================
 10. TELA CONFIGURAÇÃO
@@ -709,8 +739,6 @@ main {
     flex-direction: column;
     align-items: center;
 }
- 
-
 
 
 /* ==========================================================
@@ -1128,13 +1156,12 @@ body.deslogado .acesso {
     line-height: 1.3;
 }
 
-<<<<<<< HEAD:src/style.css
+
 .botao-educacional {
     background-color: #423821;
     border-radius: 30px;
     height: 35px;
 }
-=======
 /* ==========================================================
 12. RESPONSIVIDADE
    ========================================================== */
@@ -1277,4 +1304,3 @@ body.deslogado .acesso {
         flex-wrap: wrap;
     }
 }
->>>>>>> 3be1053c232a8687a64482ff281c4a6745305635:pages/src/style.css

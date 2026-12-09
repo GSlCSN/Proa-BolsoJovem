@@ -65,6 +65,7 @@ main {
     left: 0;
     display: flex;
     flex-direction: column;
+    border-right: 1px solid var(--cor-dashboard);
 }
 
 .navbar .navlinks {
@@ -106,12 +107,12 @@ main {
     margin-top: auto;
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
     background-color: var(--cor-usuario);
     font-weight: bold;
     color: var(--cor-texto);
     text-decoration: none;
-    padding: 15px 20px;
+    padding: 18px 24px;
 }
 
 .usuario img {
@@ -120,7 +121,7 @@ main {
 
 .logo {
     width: 150px;
-    margin: 40px 40px;
+    margin: 40px 60px;
 }
 
 /* ==========================================================
@@ -298,15 +299,14 @@ main {
 }
 
 .comeco-card-progresso a {
-    margin: 0;
-    font-size: 30px;
-    margin-bottom: 50px;
+    margin: 0 0 50px;
+    font-size: 16px;
 }
 
 .progresso a {
     color: var(--cor-texto);
     text-decoration: none;
-    align-self: flex-end;
+    align-self: auto;
 }
 
 .progresso-linha {
@@ -318,12 +318,26 @@ main {
 .dica-do-dia-lampada {
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.dica-do-dia-lampada h4 {
+    font-size: 22px;
+    margin: 0;
 }
 
 .dica-do-dia-lampada img {
-    width: 32px;
+    width: 54px;
+    height: 54px;
+    flex-shrink: 0;
+    object-fit: contain;
 }
 
+.dica-do-dia p {
+    font-size: 16px;
+    line-height: 1.4;
+}
 
 /* ==========================================================
 6. TELA FINANÇAS
@@ -558,9 +572,53 @@ main {
     font-size: 60px;
 }
 
-.meta-icone img {
-    width: 80px;
+.meta .barra {
+    background-color: #3a3a3a;
+    height: 10px;
 }
+
+.meta .progresso-linha span {
+    color: var(--cor-texto);
+    font-weight: bold;
+    min-width: 44px;
+    text-align: right;
+}
+
+.topo > button {
+    background-color: var(--cor-dashboard);
+    color: #121212;
+    border: none;
+    border-radius: 30px;
+    height: 40px;
+    padding: 0 24px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: filter 0.2s;
+}
+
+.topo > button:hover {
+    filter: brightness(1.1);
+}
+
+.meta > button {
+    width: 36px;
+    height: 36px;
+    background: none;
+    border: 1px solid rgba(245, 158, 11, 0.4);
+    border-radius: 50%;
+    color: var(--cor-texto);
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.meta > button:hover {
+    background-color: var(--cor-link-ativo);
+}
+
 
 .lista-metas {
     gap: 20px;
@@ -568,6 +626,7 @@ main {
     flex-direction: column;
     color: var(--cor-texto);
 }
+
 
 /* ==========================================================
 8. TELA INVESTIMENTOS
@@ -579,6 +638,32 @@ main {
     gap: 20px;
     justify-content: center;
 }
+
+.abas button {
+    background-color: #423821;
+    color: var(--cor-texto);
+    border: none;
+    border-radius: 30px;
+    height: 35px;
+    padding: 0 28px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.abas button:hover {
+    background-color: var(--cor-dashboard);
+    color: #121212;
+}
+
+.abas button.ativa {
+    background-color: var(--cor-dashboard);
+    color: #121212;
+    font-weight: bold;
+}
+
 
 .produtos {
     display: grid;
@@ -710,6 +795,26 @@ main {
     width: 280px;
     height: auto;
     object-fit: contain;
+}
+
+.botao-educacional {
+    background-color: #423821;
+    color: var(--cor-texto);
+    border: none;
+    border-radius: 30px;
+    height: 35px;
+    padding: 0 28px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    justify-self: center;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.botao-educacional:hover {
+    background-color: var(--cor-dashboard);
+    color: #121212;
 }
 
 

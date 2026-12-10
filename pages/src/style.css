@@ -49,7 +49,7 @@ body.deslogado {
 }
 
 main {
-    margin-left: 320px;
+    margin-left: 220px;
 }
 
 
@@ -58,7 +58,7 @@ main {
    ========================================================== */
 .navbar {
     background-color: var(--cor-navbar);
-    width: 300px;
+    width: 220px;
     height: 100vh;
     position: fixed;
     top: 0;
@@ -68,23 +68,69 @@ main {
     border-right: 1px solid var(--cor-dashboard);
 }
 
+.navbar .marca {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 24px 12px 0;
+    margin-bottom: 70px;
+    font-size: 19px;
+    font-weight: bold;
+    line-height: 1.1;
+    white-space: nowrap;
+}
+
+.navbar .marca .logo {
+    flex: 0 0 auto;
+    width: 64px;
+    height: auto;
+    margin: 0;
+    object-fit: contain;
+}
+
+.navbar .marca strong{
+    color: var(--cor-dashboard)
+}
+
+.navbar .nome-marca {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.05;
+    letter-spacing: 1px;
+    font-size: 21px;
+}
+
+.navbar .nome-marca strong {
+    margin-left: 18px;
+    color: var(--cor-dashboard);
+}
+
+
 .navbar .navlinks {
     list-style: none;
     padding: 0;
-    margin: 40px 0px;
+    margin: 0;
 }
 
 .navlinks a {
     display: flex;
     align-items: center;
-    text-decoration: none;
-    padding: 10px 20px;
-    color: var(--cor-texto);
     gap: 10px;
+    width: 88%;
+    margin: 0 auto 4px;
+    padding: 9px 16px;
+    border-radius: 60px;
+    font-size: 15px;
+    text-decoration: none;
+    color: var(--cor-texto);
+    
 }
 
 .navlinks img {
-    width: 24px;
+    width: 22px;
 }
 
 .navlinks a:hover {
@@ -96,11 +142,7 @@ main {
 }
 
 .navlinks a.ativa {
-    width: 80%;
     background-color: var(--cor-link-ativo);
-    border-radius: 60px;
-    align-items: center;
-    margin: 0 auto;
 }
 
 .usuario {
@@ -119,11 +161,6 @@ main {
     width: 35px;
 }
 
-.logo {
-    width: 150px;
-    margin: 40px 60px;
-}
-
 /* ==========================================================
 4. PEÇAS REUTILIZADAS (usadas em várias telas)
    ========================================================== */
@@ -131,7 +168,7 @@ main {
 /* Troca de telas */
 .tela {
     display: none;
-    padding: 28px 40px 24px;
+    padding: 28px 24px 24px;
 }
 
 .tela.ativa {
@@ -1272,11 +1309,19 @@ body.deslogado .acesso {
    ========================================================== */
 @media (max-width: 1050px) {
     main {
-        margin-left: 250px;
+        margin-left: 190px;
     }
 
     .navbar {
-        width: 230px;
+        width: 190px;
+    }
+
+    navbar .marca {
+        font-size: 16px;
+    }
+
+    .navbar .marca .logo {
+        width: 40px;
     }
 
     .tela {
@@ -1333,8 +1378,12 @@ body.deslogado .acesso {
     }
 
     .navbar .logo {
-        width: 72px;
-        margin: 8px;
+        width: 36px;
+        margin: 0;
+    }
+
+    .marca span {
+        display: none;
     }
 
     .navbar .navlinks {

@@ -360,7 +360,7 @@ main {
 }
 
 .dica-do-dia-lampada h4 {
-    font-size: 22px;
+    font-size: 26px;
     margin: 0;
 }
 
@@ -372,7 +372,7 @@ main {
 }
 
 .dica-do-dia p {
-    font-size: 16px;
+    font-size: 20px;
     line-height: 1.4;
 }
 
@@ -863,25 +863,79 @@ main {
 #configuracoes.ativa {
     display: grid;
     grid-template-columns: 2fr 1fr;
+    gap: 24px;
 }
 
-.temas,
-.tamanhos-textos {
-    display: flex;
-    gap: 20px;
-}
-
+.temas, 
+.tamanhos-textos,
 .reduzir-animacoes {
     display: flex;
+    align-items: center;
     gap: 20px;
+    margin-bottom: 16px;
+}
+
+.temas h3,
+ .tamanhos-textos h3, 
+ .reduzir-animacoes h3 {
+    min-width: 160px;
+    margin: 0;
+}
+
+.temas label,
+.tamanhos-textos label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.reduzir-animacoes label {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    cursor: pointer;
+}
+
+input[type="radio"],
+.reduzir-animacoes input {
+    accent-color: var(--cor-dashboard);
+    width: 18px;
+    height: 18px;
+}
+
+.conta h2 {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.conta button {
+    background: none;
+    border: 1px solid var(--cor-dashboard);
+    color: var(--cor-texto);
+    border-radius: 30px;
+    padding: 10px 24px;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.conta button:hover {
+    background-color: var(--cor-link-ativo);
 }
 
 .sobre {
     display: flex;
     flex-direction: column;
     align-items: center;
+    align-self: start;
 }
 
+.sobre img {
+    width: 100px;
+    height: auto;
+    object-fit: contain;
+}
 
 /* ==========================================================
 11. LOGIN E CADASTRO

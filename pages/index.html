@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Bolso Jovem</title>
     <link rel="stylesheet" href="./src/style.css" />
+
+<script src =" https://cdn.userway.org/widget.js " data- account = " yRD6YCYq0v " ></script>
+
 </head>
 <body class="deslogado">
 
@@ -381,11 +384,11 @@
 
                 <div class="card alerta">
                     <div>
-                        <img src="./img/Finanças/alerta-sino.svg" alt="" />
+                        <img src="./img/Finanças/alerta-sino.svg" class="sino-titulo"/>
                         <h3>Alertas inteligentes de despesas</h3>
                     </div>
                     <div>
-                        <img src="./img/Finanças/placa-atencao.svg" alt="" />
+                        <img src="./img/Finanças/placa-atencao.svg" alt="" class="placa-cuidado"/>
                         <p><span>Alimentação:</span> Gasto acima do planejado. Cuidado!</p>
                     </div>
                     <div>
@@ -396,20 +399,32 @@
                         <p><span>Delivery:</span> Seu gasto aumentou este mês!</p>
                     </div>
                     <div>
-                        <img src="./img/Finanças/placa-atencao.svg" alt="" />
+                        <img src="./img/Finanças/placa-atencao.svg" alt="" class="placa-cuidado"/>
                         <p><span>Lazer:</span> Próximo do limite mensal.</p>
                     </div>
                 </div>
             </section>
 
             <section class="linha2">
-                <div class="card">
-                    <h3>Histórico Mensal: Entradas x Saídas</h3>
+                <div class="card historico-mensal">
+                    <div>
+                        <div class="cabecalho">
+                            <img src="./img/Finanças/historico-mensal-img.svg" alt="" class="logo-historico-mensal">
+                            <h3>Histórico Mensal: Entradas x Saídas</h3>
+                        </div>
+
+                        <img src="./img/Finanças/Grafico-historico-mensal.svg" alt="" class="grafico-historico-mensal">
+                    </div>
                 </div>
 
                 <div class="coluna-direita">
-                    <div class="card">
-                        <h3>Evolução de Gastos (OUT)</h3>
+                    <div class="card grafico-gastos-mini">
+                        <div class="cabecalho-gastos">
+                            <h3>Evolução de Gastos (OUT)</h3>
+                            <h3>></h3>
+                        </div>
+
+                        <img src="./img/Finanças/grafico-evolucao-gastos.svg" alt="">
                     </div>
                     <div class="mini-cards">
                         <div class="card">
@@ -635,5 +650,20 @@
     </main>
 
     <script src="./src/script.js"></script>
+
+<!-- VLibras -->
+<div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+        <div class="vw-plugin-top-wrapper"></div>
+    </div>
+</div>
+
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+
+<script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script>
+
 </body>
 </html>

@@ -148,9 +148,16 @@
         <ul class="navlinks">
             <li><a href="#inicio" class="ativa"><img src="./img/Navbar/inicio.svg" alt="" /> Início</a></li>
             <li><a href="#metas"><img src="./img/Navbar/metas_sidebar.svg" alt="" /> Metas</a></li>
-            <li><a href="#financas"><img src="./img/Navbar/financas_sidebar.svg" alt="" /> Finanças</a></li>
-            <!-- submenu gastos -->
-            <ul><li><a href="#gastos"><img src="./img/Navbar/logo_configuracoes.svg" alt="logo" /> Gastos</a></li></ul>
+            <!-- Finanças com submenu de Gastos -->
+            <li>
+                <a href="#financas" id="link-financas">
+                    <img src="./img/Navbar/financas_sidebar.svg" alt="" /> Finanças
+                    <img class="seta" src="./img/Navbar/seta_indicador_bolso_jovem.svg" alt="" />   
+                </a>
+                <ul class="submenu-gastos">
+                    <li><a href="#gastos"><img src="./img/Navbar/logo_configuracoes.svg" alt="" /> Gastos</a></li>
+                </ul>
+            </li>
             <li><a href="#investimentos"><img src="./img/Navbar/investimentos_sidebar.svg" alt="" /> Investimentos</a></li>
             <li><a href="#educacao"><img src="./img/Navbar/educacional_sidebar.svg" alt="" /> Educação</a></li>
         </ul>
@@ -448,106 +455,106 @@
             </section>
         </section>
 
-<!-- ========== TELA: GASTOS ========== -->
-<section class="tela" id="gastos">
-    <header class="topo">
-        <div>
-            <h1>REGISTRAR GASTOS</h1>
-            <p>obtenha controle sobre seu dinheiro.</p>
-        </div>
-        <img class="notificacao" src="./img/notificacao.svg" alt="Notificações" />
-    </header>
-
-    <nav class="abas2">
-        <button type="button" class="ativa" data-aba="adicionar">Adicionar</button>
-        <button type="button" data-aba="lista-gastos">Gastos</button>
-        <button type="button" data-aba="categorias">Categorias</button>
-    </nav>
-
-    <div class="coluna-gastos">
-        <div class="area-abas">
-            <div id="adicionar" class="conteudo-aba">
-                <div class="informe-valor">
-                    <p>Informe um valor</p>
-                    <label class="campo">
-                        <input type="text" id="valor" inputmode="decimal" placeholder="+ 0,00" required />
-                    </label>
+        <!-- ========== TELA: GASTOS ========== -->
+        <section class="tela" id="gastos">
+            <header class="topo">
+                <div>
+                    <h1>REGISTRAR GASTOS</h1>
+                    <p>obtenha controle sobre seu dinheiro.</p>
                 </div>
+                <img class="notificacao" src="./img/notificacao.svg" alt="Notificações" />
+            </header>
 
-                <div class="adicionar-categoria">
-                    <input type="text" id="categoria" list="lista-categorias" placeholder="Adicionar categoria" required />
+            <nav class="abas2">
+                <button type="button" class="ativa" data-aba="adicionar">Adicionar</button>
+                <button type="button" data-aba="lista-gastos">Gastos</button>
+                <button type="button" data-aba="categorias">Categorias</button>
+            </nav>
 
-                    <datalist id="lista-categorias">
-                        <option value="Alimentação"></option>
-                        <option value="Transporte"></option>
-                        <option value="Lazer"></option>
-                    </datalist>
-                </div>
+            <div class="coluna-gastos">
+                <div class="area-abas">
+                    <div id="adicionar" class="conteudo-aba">
+                        <div class="informe-valor">
+                            <p>Informe um valor</p>
+                            <label class="campo">
+                                <input type="text" id="valor" inputmode="decimal" placeholder="+ 0,00" required />
+                            </label>
+                        </div>
 
-                <div class="adicionar-detalhes">
-                    <input type="text" id="detalhes" placeholder="Adicionar detalhes" required />
+                        <div class="adicionar-categoria">
+                            <input type="text" id="categoria" list="lista-categorias" placeholder="Adicionar categoria" required />
 
-                    <!-- Checkbox-->
-                    <div>
-                        <label class="parcelado-box">Parcelado<input type="checkbox" id="mostrar-lista"></label>
+                            <datalist id="lista-categorias">
+                                <option value="Alimentação"></option>
+                                <option value="Transporte"></option>
+                                <option value="Lazer"></option>
+                            </datalist>
+                        </div>
+
+                        <div class="adicionar-detalhes">
+                            <input type="text" id="detalhes" placeholder="Adicionar detalhes" required />
+
+                            <!-- Checkbox-->
+                            <div>
+                                <label class="parcelado-box">Parcelado<input type="checkbox" id="mostrar-lista"></label>
+                            </div>
+
+                            <!-- Lista escondida -->
+                            <ul id="lista-opcoes" hidden>
+                                <li>Parcelado em 1X</li>
+                                <li>Parcelado em 2X</li>
+                                <li>Parcelado em 3X</li>
+                                <li>Parcelado em 4X</li>
+                                <li>Parcelado em 5X</li>
+                                <li>Parcelado em 6X</li>
+                                <li>Parcelado em 7X</li>
+                                <li>Parcelado em 8X</li>
+                                <li>Parcelado em 9X</li>
+                                <li>Parcelado em 10X</li>
+                                <li>Parcelado em 11X</li>
+                                <li>Parcelado em 12X</li>
+                            </ul>
+                        </div>
+
+                        <div class="cancelar-adicionar">
+                            <button type="button" id="botao-cancelar">CANCELAR</button>
+                            <button type="button" id="botao-adicionar">ADICIONAR</button>
+                        </div>
                     </div>
 
-                    <!-- Lista escondida -->
-                    <ul id="lista-opcoes" hidden>
-                        <li>Parcelado em 1X</li>
-                        <li>Parcelado em 2X</li>
-                        <li>Parcelado em 3X</li>
-                        <li>Parcelado em 4X</li>
-                        <li>Parcelado em 5X</li>
-                        <li>Parcelado em 6X</li>
-                        <li>Parcelado em 7X</li>
-                        <li>Parcelado em 8X</li>
-                        <li>Parcelado em 9X</li>
-                        <li>Parcelado em 10X</li>
-                        <li>Parcelado em 11X</li>
-                        <li>Parcelado em 12X</li>
-                    </ul>
+                    <div id="lista-gastos" class="conteudo-aba" hidden>
+                        <h2>Todos os Gastos</h2>
+                    </div>
+
+                    <div id="categorias" class="conteudo-aba" hidden>
+                        <h2>Categorias</h2>
+                    </div>
                 </div>
 
-                <div class="cancelar-adicionar">
-                    <button type="button" id="botao-cancelar">CANCELAR</button>
-                    <button type="button" id="botao-adicionar">ADICIONAR</button>
-                </div>
-            </div>
+                <!-- Coluna lateral direita -->
+                <div class="coluna-lateral">
+                    <div class="gastos-recentes">
+                        <h2>Gastos Recentes</h2>
+                        <div class="gasto">
+                            <p class="valor-gasto">R$ 105,99 em RENNER MODAS</p>
+                            <p class="valor-gasto">R$ 22,31 em UBER VIAGENS</p>
+                            <p class="valor-gasto">R$ 23,54 em ALIMENTAÇÃO</p>
+                            <p class="valor-gasto">R$ 1,99 em MARCOS VINICIUS</p>
+                        </div>
+                    </div>
 
-            <div id="lista-gastos" class="conteudo-aba" hidden>
-                <h2>Todos os Gastos</h2>
-            </div>
-
-            <div id="categorias" class="conteudo-aba" hidden>
-                <h2>Categorias</h2>
-            </div>
-        </div>
-
-        <!-- Coluna lateral direita -->
-        <div class="coluna-lateral">
-            <div class="gastos-recentes">
-                <h2>Gastos Recentes</h2>
-                <div class="gasto">
-                    <p class="valor-gasto">R$ 105,99 em RENNER MODAS</p>
-                    <p class="valor-gasto">R$ 22,31 em UBER VIAGENS</p>
-                    <p class="valor-gasto">R$ 23,54 em ALIMENTAÇÃO</p>
-                    <p class="valor-gasto">R$ 1,99 em MARCOS VINICIUS</p>
-                </div>
-            </div>
-
-            <div class="card-dica">
-                <h3>Dica</h3>
-                <div class="dica-conteudo">
-                    <p>Economizar não é deixar de viver; é escolher melhor o que merece seu dinheiro.</p>
-                    <div class="dica-lampada">
-                        <img src="./img/dica_lampada_moeda.png" alt="Lâmpada com moeda representando economia" />
+                    <div class="card-dica">
+                        <h3>Dica</h3>
+                        <div class="dica-conteudo">
+                            <p>Economizar não é deixar de viver; é escolher melhor o que merece seu dinheiro.</p>
+                            <div class="dica-lampada">
+                                <img src="./img/dica_lampada_moeda.png" alt="Lâmpada com moeda representando economia" />
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </div>
-</section>
+        </section>
 
 
         <!-- ========== TELA: INVESTIMENTOS ========== -->

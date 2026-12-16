@@ -141,6 +141,16 @@ try {
     }
   }
 
+  // Submenu de Gastos
+const linkFinancas = document.querySelector("#link-financas");
+const submenuGastos = document.querySelector(".submenu-gastos");
+const setaFinancas = document.querySelector(".seta");
+
+linkFinancas.addEventListener("click", () => {
+    submenuGastos.classList.toggle("aberto");
+    setaFinancas.classList.toggle("girada");
+});
+
 // document.addEventListener("DOMContentLoaded", () => {
 //     if (typeof campoCategoria !== "undefined" && typeof alterarCategoria === "function") {
 //         campoCategoria.addEventListener("change", alterarCategoria);

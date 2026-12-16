@@ -1843,6 +1843,25 @@ body.deslogado .acesso {
     display: block;
 }
 
+.submenu-gastos {
+    display: none;
+    list-style: none;
+}
+
+.submenu-gastos.aberto {
+    display: block;
+}
+
+.navlinks .seta {
+    width: 12px;
+    margin-left: auto;
+    transition: transform .2s;
+}
+
+.seta.girada {
+    transform: rotate(180deg);
+}
+
 @media (max-width: 900px) {
     #gastos .coluna-gastos {
         flex-direction: column;

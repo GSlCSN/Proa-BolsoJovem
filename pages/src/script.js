@@ -190,9 +190,18 @@ botaoAdicionar.addEventListener("click", () => {
         return;
     }
 
+    const gasto = {
+        id: Date.now(),
+        valor: valor,
+        categoria: categoria,
+        detalhes: detalhes,
+        data: new Date().toISOString(),
+    };
+
     const gastos = carregarGastos();
     gastos.push(gasto);
     salvarGastos(gastos);
+    renderizarGastos();
 
     campoValor.value = "";
     campoCategoria.value = "";
@@ -201,3 +210,35 @@ botaoAdicionar.addEventListener("click", () => {
     console.log(gastos);
 
 });
+
+function formatarValor(valor) {
+    return valor.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+}
+
+function renderizarGastos() {
+    const gastos = carregarGastos();
+    const todos = document.querySelector("#todos-gastos");
+    const recentes = document.querySelector(".gastos-recentes .gasto");
+
+    if (gastos.length === 0) {
+        todos.innerHTML = "<p>Nenhum gasto registrado ainda.</p>";
+        recentes.innerHTML = "<p>Nenhum gasto recente.</p>";
+        return;
+    }
+
+    const ordenados = [...gastos].reverse();
+
+    todos.innerHTML = ordenados.map((gasto) => `
+        <div class="item-gasto">
+            <p>${formatarValor(gasto.valor)} em ${gasto.detalhes || gasto.categoria}</p>
+            <small>${gasto.categoria} · ${new Date(gasto.data).toLocaleDateString("pt-BR")}</small>
+            <button type="button" class="excluir-gasto" data-id="${gasto.id}">Excluir</button>
+        </div>
+    `).join("");
+
+    recentes.innerHTML = ordenados.slice(0, 4).map((gasto) => `
+        <p class="valor-gasto">${formatarValor(gasto.valor)} em ${(gasto.detalhes || gasto.categoria).toUpperCase()}</p>
+    `).join("");
+}
+
+renderizarGastos();

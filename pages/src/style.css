@@ -41,7 +41,7 @@ body {
     margin: 0;
     background-color: var(--cor-fundo);
     color: var(--cor-texto);
-    font-family: "Roboto", sans-serif;
+    font-family: monospace
 }
 
 body.deslogado {

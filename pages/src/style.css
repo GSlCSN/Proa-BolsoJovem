@@ -904,6 +904,12 @@ input[type="radio"],
     height: 18px;
 }
 
+.conta{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
 .conta h2 {
     width: 100%;
     margin-bottom: 10px;
@@ -1049,17 +1055,17 @@ body.deslogado .acesso {
     display: flex;
     align-items: center;
     gap: 20px;
-    max-width: 190px;
-    font-size: 15px;
+    max-width: 380px;
+    font-size: 19px;
     font-weight: 500;
     line-height: 1.2;
 }
 
 .acesso-marca li img {
     background-color: var(--cor-fundo-cards);
-    width: 30px;
-    padding: 13px;
-    border-radius: 10px;
+    width: 70px;
+    padding: 15px;
+    border-radius: 12px;
 }
 
 .logo-porco {
@@ -1117,7 +1123,7 @@ body.deslogado .acesso {
     gap: 20px;
     height: 72px;
     background-color: var(--cor-fundo-cards);
-    border: 1.5px solid var(--cor-dourado-login-cadastro);
+    border: 1.5px solid var(--cor-dashboard);
     border-radius: 10px;
     padding: 0 25px 0 14px;
 }
@@ -1321,7 +1327,7 @@ body.deslogado .acesso {
 }
 
 #cadastro .botao-entrar {
-    background-color: var(--cor-dourado-login-cadastro);
+    background-color: var(--cor-dashboard); /*botão criar conta(cadastro)*/
     font-weight: bold;
 }
 
@@ -1358,6 +1364,7 @@ body.deslogado .acesso {
     border-radius: 30px;
     height: 35px;
 }
+
 /* ==========================================================
 12. RESPONSIVIDADE
    ========================================================== */

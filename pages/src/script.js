@@ -151,23 +151,18 @@ linkFinancas.addEventListener("click", () => {
     setaFinancas.classList.toggle("girada");
 });
 
-// document.addEventListener("DOMContentLoaded", () => {
-//     if (typeof campoCategoria !== "undefined" && typeof alterarCategoria === "function") {
-//         campoCategoria.addEventListener("change", alterarCategoria);
-//     }
+// Abas da tela de Gastos
+const botoesAbas = document.querySelectorAll(".abas2 button");
+const conteudosAbas = document.querySelectorAll(".conteudo-aba");
 
-//     const botoesAbas = document.querySelectorAll("#gastos .abas2 button");
-//     const conteudosAbas = document.querySelectorAll("#gastos .conteudo-aba");
+botoesAbas.forEach((botao) => {
+    botao.addEventListener("click", () => {
+        botoesAbas.forEach((b) => b.classList.remove("ativa"));
+        botao.classList.add("ativa");
 
-//     botoesAbas.forEach((botao) => {
-//         botao.addEventListener("click", () => {
-//             botoesAbas.forEach((b) => b.classList.remove("ativa"));
-//             botao.classList.add("ativa");
-
-//             const alvo = botao.dataset.aba;
-//             conteudosAbas.forEach((bloco) => {
-//                 bloco.hidden = bloco.id !== alvo;
-//             });
-//         });
-//     });
-// });
+        const alvo = botao.dataset.aba;
+        conteudosAbas.forEach((bloco) => {
+            bloco.hidden = bloco.id !== alvo;
+        });
+    });
+});

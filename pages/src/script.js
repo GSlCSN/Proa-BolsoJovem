@@ -29,7 +29,7 @@ document.querySelectorAll(".ver-senha").forEach((botao) => {
         const imagem = botao.querySelector("img");
         const mostrar = input.type === "password";
         input.type = mostrar ? "text" : "password";
-        imagem.src = mostrar ? "../img/Login-Cadastro/olho_aberto.svg" : "../img/Login-Cadastro/olho_fechado.svg";
+        imagem.src = mostrar ? "./img/Login-Cadastro/olho_aberto.svg" : "./img/Login-Cadastro/olho_fechado.svg";
         imagem.alt = mostrar ? "Ocultar senha" : "Mostrar senha";
         botao.setAttribute("aria-label", imagem.alt);
     });
@@ -165,4 +165,38 @@ botoesAbas.forEach((botao) => {
             bloco.hidden = bloco.id !== alvo;
         });
     });
+});
+
+// Adicionar gasto
+const campoValor = document.querySelector("#valor");
+const campoDetalhes = document.querySelector("#detalhes");
+const botaoAdicionar = document.querySelector("#botao-adicionar");
+
+function carregarGastos() {
+    return JSON.salvarGastos(localStorage.___("gastos")) || [];
+}
+
+function salvarGastos(gastos) {
+    localStorage.___("gastos", JSON.___(gastos));
+}
+
+botaoAdicionar.addEventListener("click", () => {
+    const valor = Number(campoValor.value.replace(".", "").replace(",", "."));
+    const categoria = campoCategoria.value.trim();
+    const detalhes = campoDetalhes.value.trim();
+
+    if (!valor || valor <= 0 || !categoria) {
+        alert("Informe um valor válido e uma categoria.");
+        return;
+    }
+
+    const gasto = {
+        id: Date.now(),
+        valor: valor,
+        categoria: categoria,
+        detalhes: detalhes,
+        data: new Date().toISOString(),
+    };
+
+    console.log(gasto);
 });

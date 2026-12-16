@@ -1,0 +1,2027 @@
+diff --cc index.html
+index 2f1bc14,fe3aab9..0000000
+--- a/index.html
++++ b/index.html
+@@@ -6,8 -6,680 +6,23 @@@
+      <meta http-equiv="refresh" content="0; url=home-page2/index.html">
+      <title>Bolso jovem</title>
+  </head>
+ -<<<<<<< HEAD
+ -<body class="deslogado">
+  
+ -    <!-- ========== LOGIN E CADASTRO ========== -->
+ -
+ -    <div class="acesso">
+ -
+ -        <aside class="acesso-marca">
+ -
+ -            <div class="logo-acesso">
+ -
+ -                <img src="./home-page2/logo.png" alt="Logo Bolso Jovem">
+ -
+ -                <div>
+ -
+ -                    <p>Bolso</p>
+ -                    <p><span>Jovem</span></p>
+ -
+ -                </div>
+ -
+ -            </div>
+ -
+ -            <p>Aprenda, planeje e conquiste seus objetivos financeiros</p>
+ -            
+ -            <ul>
+ -                <li><img src="./img/Login-Cadastro/material-symbols_finance-mode-rounded.svg" alt="">Controle suas finanças</li>
+ -                <li><img src="./img/Login-Cadastro/energy-icons_graduation-cap-20-bold.svg" alt="">Aprenda sobre investimentos</li>
+ -                <li><img src="./img/Login-Cadastro/Meta.svg" alt="">Realize seus planos</li>
+ -            </ul>
+ -
+ -            <img src="./home-page2/porquinho.png" alt="" class="logo-porco">
+ -
+ -        </aside>
+ -
+ -
+ -        <!-- ========== LOGIN ========== -->
+ -
+ -        <section class="tela-acesso card ativa" id="login">
+ -
+ -            <h1>Bem-vindo de volta!</h1>
+ -
+ -            <p class="descricao-texto">Acesse sua conta e continue sua jornada com Bolso Jovem.</p>
+ -
+ -            <form id="form-login">
+ -
+ -                <label class="campo">
+ -                    <img src="./img/Login-Cadastro/perfil.svg" alt="">
+ -                    <input type="email" id="login-perfil" placeholder="Seu e-mail" required>
+ -                </label>
+ -                
+ -                <label class="campo">
+ -                    <img src="./img/Login-Cadastro/cadeado.svg" alt="">
+ -                    <input type="password" id="login-senha" placeholder="Sua senha" required>
+ -                    <button type="button" class="ver-senha"><img src="./img/olho_fechado.svg" alt="Mostrar senha"></button>
+ -                </label>
+ -
+ -                <div class="lembrar">
+ -                    <label><input type="checkbox">Lembrar de mim</label>
+ -                    <a href="#">Esqueceu a senha?</a>
+ -                </div>
+ -
+ -                <p id="erro-login"></p>
+ -                <button type="submit" class="botao-entrar">Entrar →</button>
+ -
+ -            </form>
+ -
+ -            <p class="divisor">ou</p>
+ -
+ -            <button type="button" class="botao-entrar-google">
+ -                <img src="./img/Login-Cadastro/Simbolo-google.svg" alt="Login gmail">
+ -                <span>Entrar com Google</span>
+ -            </button>
+ -
+ -            <div class="final-pagina">
+ -                <p>Ainda não tem uma conta?</p>
+ -                
+ -                <a href="#cadastro" class="trocar-acesso">Cadastre-se</a>
+ -            </div>
+ -
+ -        </section>
+ -
+ -        <!-- ========== CADASTRO ========== -->
+ -
+ -        <section class="tela-acesso card" id="cadastro">
+ -
+ -            <h1>Crie uma conta!</h1>
+ -            <p class="descricao-texto">Crie sua conta no Bolso Jovem e tenha controle fácil sobre suas finanças.</p>
+ -
+ -            <form id="form-cadastro">
+ -
+ -                <label class="campo">
+ -                    <img src="./img/Login-Cadastro/perfil.svg" alt="">
+ -                    <input type="email" id="cadastro-perfil" placeholder="Seu e-mail" required>
+ -                </label>
+ -
+ -                <label class="campo">
+ -                    <img src="./img/Login-Cadastro/perfil.svg" alt="">
+ -                    <input type="text" id="cadastro-nome" placeholder="Seu nome" required>
+ -                </label>
+ -
+ -                <label class="campo">
+ -                    <img src="./img/Login-Cadastro/cadeado.svg" alt="">
+ -                    <input type="password" id="cadastro-senha" placeholder="Sua senha" required>
+ -                    <button type="button" class="ver-senha"><img src="./img/olho_fechado.svg" alt="Mostrar senha"></button>
+ -                </label>
+ -
+ -                <label class="campo">
+ -                    <img src="./img/Login-Cadastro/cadeado.svg" alt="">
+ -                    <input type="password" id="cadastro-senha-confirmacao" placeholder="Confirme sua senha" required>
+ -                    <button type="button" class="ver-senha"><img src="./img/olho_fechado.svg" alt="Mostrar senha"></button>
+ -                </label>
+ -
+ -                <div class="termos-uso">
+ -                    <label><input type="checkbox" required><span>Li e aceito os <strong>Termos de Uso</strong> e a <strong>Política de Privacidade</strong>.</span></label>
+ -                </div>
+ -                
+ -                <div class="comunicacoes">
+ -                    <label><input type="checkbox"><span>Aceito receber comunicações promocionais e ofertas.</span></label>
+ -                </div>
+ -
+ -                <p id="erro-cadastro"></p>
+ -                <button type="submit" class="botao-entrar">Criar sua conta →</button>
+ -            </form>
+ -
+ -            <a href="#login" class="trocar-acesso botao-cancelar">Cancelar</a>
+ -
+ -            <div class="final-pagina">
+ -                <p>Já possui uma conta?</p>
+ -                <a href="#login" class="trocar-acesso">Entrar</a>
+ -            </div>
+ -
+ -        </section>
+ -    </div>
+ -
+ -    <!-- ========== NAVBAR ========== -->
+ -    <nav class="navbar">
+ -        <img class="logo" src="./home-page2/logo.png" alt="Bolso Jovem">
+ -        <ul class="navlinks">
+ -            <li><a href="#inicio" class="ativa"><img src="./img/Navbar/inicio.svg" alt=""> Início</a></li>
+ -            <li><a href="#metas"><img src="./img/Navbar/metas_sidebar.svg" alt="">Metas</a></li>
+ -            <li><a href="#financas"><img src="./img/Navbar/financas_sidebar.svg" alt="">Finanças</a></li>
+ -            <li><a href="#investimentos"><img src="./img/Navbar/investimentos_sidebar.svg" alt="">Investimentos</a></li>
+ -            <li><a href="#educacao"><img src="./img/Navbar/educacional_sidebar.svg" alt="">Educação</a></li>
+ -        </ul>
+ -
+ -        <a href="#configuracoes" class="usuario">
+ -            <img src="./img/Login-Cadastro/perfil.svg" alt="">
+ -            <span>*****</span>    
+ -        </a>
+ -    </nav>
+ -
+ -    <main>
+ -
+ -        <!-- ========== TELA: INÍCIO ========== -->
+ -        <section class="tela ativa" id="inicio">
+ -            <header class="topo">
+ -                <h1>Olá, ***!</h1>
+ -                <img class="notificacao" src="./img/notificacao.svg" alt="Notificações">
+ -            </header>
+ -
+ -            <!-- Card do saldo -->
+ -            <div class="resumo-periodo">
+ -                <div class="saldo-info">
+ -                    <p class="saldo-titulo">Seu saldo</p>
+ -                    <p class="saldo-valor">R$ ****,** <button><img src="./img/olho_fechado.svg" alt="Mostrar saldo"></button></p>
+ -                    <p><span class="positivo">↑ 8%</span> Em relação ao mês anterior</p>
+ -                </div>
+ -                <div class="saldo-grafico"><img src="./img/grafico_saldo.svg" alt=""></div>
+ -            </div>
+ -
+ -            <!-- Atalhos -->
+ -            <div class="card atalhos">
+ -                <div class="atalho">
+ -                    <div class="atalho-icone">
+ -                        <a href="#financas"><img src="./img/Navbar/financas_sidebar.svg" alt=""></a>
+ -                    </div>
+ -                    <p>Finanças</p>
+ -                </div>
+ -                <div class="atalho">
+ -                    <div class="atalho-icone">
+ -                        <a href="#metas"><img src="./img/Navbar/metas_sidebar.svg" alt=""></a>
+ -                    </div>
+ -                    <p>Metas</p>
+ -                </div>
+ -                <div class="atalho">
+ -                    <div class="atalho-icone">
+ -                        <a href="#investimentos"><img src="./img/Navbar/investimentos_sidebar.svg" alt=""></a>
+ -                    </div>
+ -                    <p>Investimentos</p>
+ -                </div>
+ -                <div class="atalho">
+ -                    <div class="atalho-icone">
+ -                        <a href="#educacao"><img src="./img/Navbar/educacional_sidebar.svg" alt=""></a>
+ -                    </div>
+ -                    <p>Educação Financeira</p>
+ -                </div>
+ -            </div>
+ -
+ -            <!-- Cards de baixo: progresso + dica do dia -->
+ -            <div class="cards-baixo">
+ -                <div class="card progresso">
+ -                    <p>Sua jornada de aprendizado</p>
+ -                    <a href="#educacao">Ver detalhes ></a>
+ -                    <div class="progresso-linha">
+ -                        <div class="barra">
+ -                            <div class="barra-preenchida" style="width: 60%;"></div>
+ -                        </div>
+ -                        <span>60%</span>
+ -                    </div>
+ -                    <p>Continue aprendendo sobre investimentos</p>
+ -                </div>
+ -
+ -                <div class="card dica-do-dia">
+ -                    <div class="dica-do-dia-lampada">
+ -                        <h4>Dica do dia</h4>
+ -                        <img src="./img/dica_lampada.svg" alt="">
+ -                    </div>
+ -                    <p>Comece com pequenos hábitos. Guardar um pouco todo mês já faz diferença!</p>
+ -                </div>
+ -            </div>
+ -        </section>
+ -
+ -        <!-- ========== TELA: METAS ========== -->
+ -        <section class="tela" id="metas">
+ -            <header class="topo">
+ -                <div>
+ -                    <h1>Minhas metas</h1>
+ -                    <p>Defina objetivos e acompanhe seu progresso.</p>
+ -                </div>
+ -                <button>+ Nova Meta</button>
+ -            </header>
+ -
+ -            <div class="lista-metas">
+ -                <div class="card meta">
+ -                    <div class="meta-icone"><img src="./img/Metas/notebook.svg" alt=""></div>
+ -                    <div class="meta-info">
+ -                        <h3>Comprar um notebook</h3>
+ -                        <div class="progresso-linha">
+ -                        <div class="barra">
+ -                            <div class="barra-preenchida" style="width: 68%;"></div>
+ -                        </div>
+ -                            <span>68%</span>
+ -                        </div>
+ -                        <p>3.000,00 até 03/27</p>
+ -                    </div>
+ -                    <button>...</button>
+ -                </div>
+ -                
+ -                <div class="card meta">
+ -                    <div class="meta-icone"><img src="./img/Metas/viagem.svg" alt=""></div>
+ -                    <div class="meta-info">
+ -                        <h3>Viagem dos Sonhos </h3>
+ -                        <div class="progresso-linha">
+ -                        <div class="barra">
+ -                            <div class="barra-preenchida" style="width: 89%;"></div>
+ -                        </div>
+ -                            <span>89%</span>
+ -                        </div>
+ -                        <p>5.000,00 até 05/27</p>
+ -                    </div>
+ -                    <button>...</button>
+ -                </div>
+ -                
+ -                <div class="card meta">
+ -                    <div class="meta-icone"><img src="./img/Metas/imovel.svg" alt=""></div>
+ -                    <div class="meta-info">
+ -                        <h3>Investir em um imovel</h3>
+ -                        <div class="progresso-linha">
+ -                        <div class="barra">
+ -                            <div class="barra-preenchida" style="width: 42%;"></div>
+ -                        </div>
+ -                            <span>42%</span>
+ -                        </div>
+ -                        <p>25.000,00 até 01/28</p>
+ -                    </div>
+ -                    <button>...</button>
+ -                </div>
+ -                
+ -            </div>
+ -        </section>
+ -
+ -        <!-- ========== TELA: FINANÇAS ========== -->
+ -        <section class="tela" id="financas">
+ -
+ -            <header class="topo">
+ -
+ -                <div>
+ -
+ -                    <h1>PAINEL DE RELATÓRIOS</h1>
+ -                    <p>OUTUBRO 2026</p>
+ -
+ -                </div>
+ -
+ -            </header>
+ -
+ -            <section class="linha1">
+ -                <div class="card">
+ -                    <h3>Últimas transações</h3>
+ -                    <div class="transacao">
+ -                        <div class="transacao-info">
+ -                            <img src="./img/ifood.svg" alt="icone ifood" class="icone-transacao">
+ -                            <div class="transacao-nome-data">
+ -                                <h2>Ifood</h2>
+ -                                <p>09.11.2026</p>
+ -                            </div>
+ -                        </div>
+ -                        <p>R$ 130</p>
+ -                    </div>
+ -
+ -                    <div class="transacao">
+ -                        <div class="transacao-info">
+ -                            <img src="./img/nubank.svg" alt="icone nubank" class="icone-transacao">
+ -                            <div class="transacao-nome-data">
+ -                                <h2>NUBANK</h2>
+ -                                <p>06.11.2026</p>
+ -                            </div>
+ -                        </div>
+ -                        <p>R$ 240</p>
+ -                    </div>
+ -
+ -                    <div class="transacao">
+ -                        <div class="transacao-info">
+ -                            <img src="./img/spotify.svg" alt="icone spotify" class="icone-transacao">
+ -                            <div class="transacao-nome-data">
+ -                                <h2>SPOTIFY</h2>
+ -                                <p>03.11.2026</p>
+ -                            </div>
+ -                        </div>
+ -                        <p>R$ 12,90</p>
+ -                    </div>
+ -
+ -                    <div class="transacao">
+ -                        <div class="transacao-info">
+ -                            <img src="./img/marisa.svg" alt="icone ifood" class="icone-transacao">
+ -                            <div class="transacao-nome-data">
+ -                                <h2>MARISA</h2>
+ -                                <p>01.11.2026</p>
+ -                            </div>
+ -                        </div>
+ -                        <p>R$ 360</p>
+ -                    </div>
+ -                </div>
+ -                <div class="card gastos">
+ -                    
+ -                    <h3>Gastos por categoria (OUT)</h3>
+ -
+ -                    <div class="mini-cards">
+ -                        <div>
+ -                            <img src="./img/Grafico_gastos.svg" alt="Grafico de gastos" class="grafico-gastos">
+ -                        </div>
+ -                        <div class="gastos-info">
+ -                            <div class="gastos-info-dados">
+ -                                <div>
+ -                                    <h2>Alimentação:</h2>
+ -                                    <p>R$ 893</p>
+ -                                </div>
+ -                                <div>
+ -                                    <h2>Transporte:</h2>
+ -                                    <p>R$ 396</p>
+ -                                </div>
+ -                                <div>
+ -                                    <h2>Lazer:</h2>
+ -                                    <p>R$ 356,40</p>
+ -                                </div>
+ -                                <div>
+ -                                    <h2>Moradia:</h2>
+ -                                    <p>R$ 237,50</p>
+ -                                </div>
+ -                                <div>
+ -                                    <h2>Saúde:</h2>
+ -                                    <p>R$ 197</p>
+ -                                </div>
+ -                            </div>
+ -                        </div>
+ -                    </div>
+ -                </div>
+ -                <div class="card">
+ -                    <h3>Alertas inteligentes de despesas</h3> 
+ -                    <p>⚠️ Alimentação: Gasto acima do planejado. Cuidado!</p>
+ -                    <p>🔴 Delivery: Seu gasto aumentou este mês!</p>
+ -                    <p>⚠️ Lazer: Próximo do limite mensal.</p>
+ -                </div>
+ -            </section>
+ -
+ -            <section class="linha2">
+ -                <div class="card">
+ -                    <h3>Histórico Mensal: Entradas x Saídas</h3>
+ -                </div>
+ -
+ -                <div class="coluna-direita">
+ -                    <div class="card">
+ -                        <h3>Evolução de Gastos (OUT)</h3>
+ -                    </div>
+ -                    <div class="mini-cards">
+ -                        <div class="card">
+ -                            <h3>Meta de Gastos</h3>
+ -                        </div>
+ -                        <div class="card">
+ -                            <h3>Sugestões</h3>
+ -                            <p>Dica financeira: “Com economias, invista 150 no tesouro direto”.</p>
+ -                        </div>
+ -                    </div>
+ -                </div>
+ -            </section>
+ -        </section>
+ -
+ -        <!-- ========== TELA: INVESTIMENTOS ========== -->
+ -        <section class="tela" id="investimentos">
+ -            <header class="topo">
+ -                    <div>
+ -
+ -                    <h1>Simulador de investimentos</h1>
+ -                    <p>Descubra como seu dinheiro pode crescer.</p>
+ -
+ -                    </div>
+ -            </header>
+ -
+ -            <div class="abas">
+ -                <button>Para você</button>
+ -                <button>Renda fixa</button>
+ -                <button>Diversifique</button>
+ -            </div>
+ -
+ -            <div class="produtos">
+ -
+ -                <div class="card produto">
+ -                    <span class="etiqueta1">Isento de IR</span>
+ -                    <h3>LCA | DI 8 MESES</h3>
+ -                    <p class="risco-baixo">Risco baixo</p>
+ -
+ -                    <div class="produto-linha">
+ -                        <span>Aplicação mínima</span>
+ -                        <span>R$ 1.000,00</span>
+ -                    </div>
+ -
+ -                    <div class="produto-linha">
+ -                        <span>Resgate</span>
+ -                        <span>D+240</span>
+ -                    </div>
+ -
+ -                    <div class="produto-linha">
+ -                        <span>Rentabilidade</span>
+ -                        <span class="positivo">86,50% CDI</span>
+ -                    </div>
+ -                </div>
+ -
+ -                <div class="card produto">
+ -                    <span class="etiqueta2">Reserva de Emergência</span>
+ -                    <h3>CDB | DI Santander</h3>
+ -                    <p class="risco-baixo">Risco baixo</p>
+ -
+ -                    <div class="produto-linha">
+ -                        <span>Aplicação mínima</span>
+ -                        <span>R$ 1,00</span>
+ -                    </div>
+ -
+ -                    <div class="produto-linha">
+ -                        <span>Resgate</span>
+ -                        <span>A qualquer momento</span>
+ -                    </div>
+ -
+ -                    <div class="produto-linha">
+ -                        <span>Rentabilidade</span>
+ -                        <span class="positivo">100% CDI</span>
+ -                    </div>
+ -                </div>
+ -
+ -                <div class="card produto">
+ -                    <span class="etiqueta3">Renda Fixa DI</span>
+ -                    <h3>FUNDO | Premium DI </h3>
+ -                    <p class="risco-baixo">Risco baixo</p>
+ -
+ -                    <div class="produto-linha">
+ -                        <span>Aplicação mínima</span>
+ -                        <span>R$ 1,00</span>
+ -                    </div>
+ -
+ -                    <div class="produto-linha">
+ -                        <span>Resgate</span>
+ -                        <span>A qualquer momento</span>
+ -                    </div>
+ -
+ -                    <div class="produto-linha">
+ -                        <span>Rentabilidade</span>
+ -                        <span class="positivo">14,62% CDI</span>
+ -                    </div>
+ -                </div>
+ -
+ -            </div>
+ -
+ -            <div class="linha-investimentos">
+ -
+ -                <div class="card resumo-carteira">
+ -
+ -                    <h2>Resumo da carteira</h2>
+ -                    <h3 class="positivo">R$ 1.250,00</h3>
+ -
+ -                    <div class="carteira-grafico">
+ -
+ -                        <div class="pizza"></div>
+ -
+ -                        <div class="legenda">
+ -
+ -                            <p><span class="cor-legenda renda-fixa"></span> Renda fixa: 75%</p>
+ -
+ -                            <p><span class="cor-legenda reserva"></span> Reserva: 25%</p>
+ -
+ -                        </div>
+ -
+ -                    </div>
+ -
+ -                </div>
+ -
+ -                <div class="card dicas-rapidas">
+ -
+ -                    <h2>Dicas rápidas</h2>
+ -
+ -                    <div class="mini-cards">
+ -
+ -                        <div class="card">
+ -
+ -                            <h2>Dica #1</h2>
+ -                            <p>Comece sua reserva de emergência com apenas R$ 1,00 em CDB com liquidez diária! </p>
+ -
+ -                        </div>
+ -
+ -                        <div class="card">
+ -
+ -                            <h2>Dica #2</h2>
+ -                            <p>A constância nos aportes é mais importante que o valor inicial. Invista todo mês! </p>
+ -
+ -                        </div>
+ -
+ -                    </div>
+ -                    
+ -                </div>
+ -
+ -            </div>
+ -        </section>
+ -
+ -        <!-- ========== TELA: EDUCAÇÃO ========== -->
+ -        <section class="tela" id="educacao">
+ -            <header class="topo">
+ -                <div>
+ -                    <h1>Aprenda sobre dinheiro</h1>
+ -                    <p>Conhecimento é o primeiro passo para uma vida financeira saudavel.</p>
+ -                </div>
+ -            </header>
+ -            <div class="modulos">
+ -                <div class="card">
+ -                    <div class="modulo-icone">📖</div>
+ -                    <h3>Conceitos básicos</h3>
+ -                    <p>Entenda o que é orçamento,juros e inflação</p>
+ -                    <button class="botao-educacional">Acessar</button>
+ -                </div>
+ -                
+ -                <div class="card">
+ -                    <div class="modulo-icone">🧮</div>
+ -                    <h3>Simulador</h3>
+ -                    <p>Teste na pratica o que aprendeu</p>
+ -                    <button class="botao-educacional">Acessar</button>
+ -                </div>
+ -                
+ -                <div class="card">
+ -                    <div class="modulo-icone">🏆</div>
+ -                    <h3>Desafios</h3>
+ -                    <p>Responda perguntas e desenvolva seus conhecimentos</p>
+ -                    <button class="botao-educacional">Acessar</button>
+ -                </div>
+ -            </div>
+ -
+ -            <div class="card jornada">
+ -                <div>
+ -                    <h2>Sua jornada de aprendizado</h2>
+ -                    <div class="progresso-linha">
+ -                        <div class="barra">
+ -                            <div class="barra-preenchida" style="width: 60%;"></div>
+ -                        </div>
+ -                            <span>60%</span>
+ -                    </div>
+ -                    <p>Continue sua jornada!</p>
+ -
+ -                </div>
+ -                <span>🎓</span>
+ -            </div>
+ -        </section>
+ -
+ -        <!-- ========== TELA: CONFIGURAÇÕES ========== -->
+ -        <section class="tela" id="configuracoes">
+ -            <div class="config-opcoes">
+ -                <header>
+ -
+ -                    <h1>Configurações</h1>
+ -                    <p>Personalize sua experiência no Bolso Jovem.</p>
+ -
+ -                </header>
+ -
+ -                <div class="aparencia">
+ -                    <h2>Aparência</h2>
+ -
+ -                    <div class="temas">
+ -
+ -                        <h3>Tema</h3>
+ -
+ -                        <label><input type="radio" name="tema" checked > Escuro</label>
+ -                        <label><input type="radio" name="tema"> Claro</label>
+ -                        <label><input type="radio" name="tema"> Automatico</label>
+ -
+ -                    </div>
+ -
+ -                    <div class="tamanhos-textos" >
+ -
+ -                        <h3>Tamanho do texto</h3>
+ -
+ -                        <label><input type="radio" name="tamanho-texto" checked>Padrão</label>
+ -                        <label><input type="radio" name="tamanho-texto">Médio</label>
+ -                        <label><input type="radio" name="tamanho-texto">Grande</label>
+ -
+ -                    </div>
+ -
+ -                </div>
+ -
+ -                <div class="reduzir-animacoes">
+ -                    <h3>Reduzir animação</h3>
+ -
+ -                    <input type="checkbox">
+ -
+ -                </div>
+ -
+ -                <div class="conta">
+ -
+ -                    <h2>Conta</h2>
+ -
+ -                    <button>Alterar perfil</button>
+ -
+ -                    <button>Sair da conta</button>
+ -
+ -                </div>
+ -            </div>
+ -
+ -            <aside class="card sobre">
+ -                <img src="./img/Navbar/logo_configuracoes.svg" alt="Bolso Jovem">
+ -                <h3>Sobre o Bolso Jovem</h3>
+ -                <p>Aprenda, organize e conquiste seus objetivos financeiros.</p>
+ -                <p>Versão 1.0.0</p>
+ -            </aside>
+ -
+ -
+ -        </section>
+ -    </main>
+ -
+ -    <script src="./src/script.js"></script>
+ -
+ -    
+ -
+ -=======
+  <body>
+      <p>Abrindo a página inicial… <a href="home-page2/index.html">Clique aqui se não abrir automaticamente.</a></p>
+ ->>>>>>> 3be1053c232a8687a64482ff281c4a6745305635
+ -
++ 
+ -<!-- VLibras -->
+ -<div vw class="enabled">
+ -    <div vw-access-button class="active"></div>
+ -    <div vw-plugin-wrapper>
+ -        <div class="vw-plugin-top-wrapper"></div>
+++    <!-- VLibras -->
+++    <div vw class="enabled">
+++        <div vw-access-button class="active"></div>
+++        <div vw-plugin-wrapper>
+++            <div class="vw-plugin-top-wrapper"></div>
+++        </div>
++     </div>
+ -</div>
++ 
+ -<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+++    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
++ 
+ -<script>
+ -    new window.VLibras.Widget('https://vlibras.gov.br/app');
+ -</script>
+++    <script>
+++        new window.VLibras.Widget('https://vlibras.gov.br/app');
+++    </script>
++ 
+  </body>
+  </html>
+diff --git a/Proa-BolsoJovem b/Proa-BolsoJovem
+deleted file mode 160000
+index d311aa8..0000000
+--- a/Proa-BolsoJovem
++++ /dev/null
+@@ -1 +0,0 @@
+-Subproject commit d311aa8f551668c5fe0488729372134a7c0a8c2d
+diff --git a/home-page/index.html b/home-page/index.html
+deleted file mode 100644
+index baf9368..0000000
+--- a/home-page/index.html
++++ /dev/null
+@@ -1,390 +0,0 @@
+-
+-<!DOCTYPE html>
+-<html lang="pt-BR">
+-
+-<head>
+-    <meta charset="UTF-8">
+-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+-
+-    <title>Bolso Jovem | Educação Financeira</title>
+-
+-    <link rel="stylesheet" href="style.css">
+-
+-    <link rel="preconnect" href="">
+-    <link rel="preconnect" href="" crossorigin>
+-
+-    <link href="" rel="stylesheet">
+-</head>
+-
+-<body>
+-
+-    <!-- Cabecaho-->
+-
+-    <header class="cabecalho" id="inicio">
+-
+-        <div class="conteudo-cabecalho">
+-
+-            <a href="#inicio" class="logo-site">
+-                <span class="icone-logo">BJ</span>
+-                <span>Bolso <strong>Jovem</strong></span>
+-            </a>
+-
+-            <nav class="menu-navegacao">
+-                <a href="#inicio" class="link-ativo">Início</a>
+-                <a href="#sobre-nos">Sobre Nós</a>
+-                <a href="#avaliacoes">FAQ</a>
+-            </nav>
+-
+-            <div class="botoes-cabecalho">
+-                <a href="login" class="botao botao-secundario">Acessar</a>
+-                <a href="botao de cadastrol" class="botao botao-principal">Cadastre-se</a>
+-            </div>
+-
+-        </div>
+-
+-    </header>
+-
+-
+-    <main>
+-
+-        <!-- Apresentacao-->
+-
+-        <section class="apresentacao">
+-
+-            <div class="texto-apresentacao">
+-
+-                <span class="etiqueta-apresentacao">
+-                    Educação financeira para todos
+-                </span>
+-
+-                <h1>
+-                    Bem-vindo ao<br>
+-                    <span>Bolso Jovem!</span>
+-                </h1>
+-
+-                <p>
+-                    Aprenda a cuidar do seu dinheiro, conquiste seus objetivos
+-                    e construa um futuro melhor.
+-                </p>
+- 
+-
+-                <div class="botoes-apresentacao">
+-                    <a href="botao de cadastro" class="botao botao-principal">
+-                        Começar agora
+-                    </a>
+-
+-                    <a href="#sobre-nos" class="botao botao-secundario">
+-                        Saiba mais
+-                    </a>
+-                </div>
+-
+-            </div>
+-
+-            <div class="imagem-apresentacao">
+-
+-                
+-
+-                <div class="ilustracao-carteira">
+-                    $
+-                    <span>+</span>
+-                </div>
+-
+-            </div>
+-
+-        </section>
+-
+-
+-        <!-- Sobre nos -->
+-
+-        <section class="sobre-nos secao-conteudo" id="sobre-nos">
+-
+-            <div class="titulo-conteudo">
+-
+-                <span>Conheça o projeto</span>
+-
+-                <h2>Quem somos<span>:</span></h2>
+-
+-            </div>
+-
+-            <div class="texto-sobre">
+-
+-                <p>
+-                    <strong>O Bolso Jovem</strong> é uma plataforma de educação
+-                    financeira feita para pessoas com dificuldade em se organizar
+-                    financeiramente. Acreditamos que ninguém precisa ser especialista
+-                    em finanças para organizar o próprio dinheiro: só precisa de uma
+-                    explicação simples e de uma ferramenta que mostre, na prática,
+-                    para onde o dinheiro está indo e como organizá-lo.
+-                </p>
+-
+-                <p>
+-                    Por isso, unimos um site de controle financeiro com conteúdo
+-                    para aprender: orçamento, juros compostos, reserva de emergência,
+-                    dívidas e os primeiros passos para investir.
+-                </p>
+-
+-                <div class="lista-missao-visao-valores">
+-
+-                    <div>
+-                        <h3>Missão</h3>
+-                        <p>
+-                            Dar a todo jovem as ferramentas para controlar
+-                            o dinheiro e realizar seus objetivos.
+-                        </p>
+-                    </div>
+-
+-                    <div>
+-                        <h3>Visão</h3>
+-                        <p>
+-                            Uma geração que decide sobre dinheiro
+-                            com segurança e sem medo.
+-                        </p>
+-                    </div>
+-
+-                    <div>
+-                        <h3>Valores</h3>
+-                        <p>
+-                            Linguagem simples, transparência,
+-                            acesso para todos e aprender fazendo.
+-                        </p>
+-                    </div>
+-
+-                </div>
+-
+-            </div>
+-
+-        </section>
+-
+-
+-        <!-- Recursos -->
+-
+-        <section class="recursos secao-conteudo" id="recursos">
+-
+-            <div class="titulo-conteudo">
+-
+-                <span>Recursos da plataforma</span>
+-
+-                <h2>O que fazemos<span>:</span></h2>
+-
+-                <p>
+-                    Tudo o que você precisa para sair do zero e criar
+-                    o hábito de cuidar do seu dinheiro.
+-                </p>
+-
+-            </div>
+-
+-            <div class="lista-recursos">
+-
+-                <article class="cartao-recurso">
+-
+-                    <div class="numero-recurso">01</div>
+-
+-                    <h3>Controle de gastos</h3>
+-
+-                    <p>
+-                        Lance entradas e saídas e acompanhe seu saldo do mês.
+-                        Registre cada gasto por categoria e veja o saldo atualizado.
+-                    </p>
+-
+-                </article>
+-
+-
+-                <article class="cartao-recurso">
+-
+-                    <div class="numero-recurso">02</div>
+-
+-                    <h3>Metas</h3>
+-
+-                    <p>
+-                        Defina objetivos e veja o quanto falta para chegar lá.
+-                        Acompanhe suas conquistas e seu progresso.
+-                    </p>
+-
+-                </article>
+-
+-
+-                <article class="cartao-recurso">
+-
+-                    <div class="numero-recurso">03</div>
+-
+-                    <h3>Aprendizado</h3>
+-
+-                    <p>
+-                        Aprenda conceitos financeiros com explicações simples,
+-                        exemplos do cotidiano e atividades.
+-                    </p>
+-
+-                </article>
+-
+-
+-                <article class="cartao-recurso">
+-
+-                    <div class="numero-recurso">04</div>
+-
+-                    <h3>Simulador e desafios</h3>
+-
+-                    <p>
+-                        Teste decisões em situações fictícias e coloque
+-                        seus conhecimentos à prova.
+-                    </p>
+-
+-                </article>
+-
+-            </div>
+-
+-        </section>
+-
+-
+-        <!-- Logos de parceiross -->
+-
+-        <section class="faixa-parceiros">
+-
+-            <div class="lista-parceiros">
+-
+-                <!-- imagens das logos -->
+-
+-                <div class="espaco-logo-parceiro">Logo 1</div>
+-                <div class="espaco-logo-parceiro">Logo 2</div>
+-                <div class="espaco-logo-parceiro">Logo 3</div>
+-                <div class="espaco-logo-parceiro">Logo 4</div>
+-                <div class="espaco-logo-parceiro">Logo 5</div>
+-
+-            </div>
+-
+-        </section>
+-
+-
+-        <!-- Avaliacoes -->
+-
+-        <section class="avaliacoes-usuarios secao-conteudo" id="avaliacoes">
+-
+-            <div class="titulo-conteudo titulo-centralizado">
+-
+-                <span>Opiniões de quem conheceu</span>
+-
+-                <h2>Conheça pessoas que avaliaram nossa página!</h2>
+-
+-            </div>
+-
+-            <div class="avaliacao-geral">
+-
+-                <p>Excelente</p>
+-
+-                <div class="estrelas">★★★★★</div>
+-
+-                <span>4,8/5 (exemplo ilustrativo)</span>
+-
+-            </div>
+-
+-            <div class="lista-depoimentos">
+-
+-                
+-
+-                    <h3>
+-                        Ana Clara
+-                        <span>— 19 anos | Estudante</span>
+-                    </h3>
+-
+-                    <div class="estrelas">★★★★★</div>
+-
+-                    <p>
+-                        "Gostei da ideia de conseguir visualizar meus gastos
+-                        em um só lugar. Isso ajuda muito a entender para onde
+-                        meu dinheiro está indo."
+-                    </p>
+-
+-                </article>
+-
+-
+-                <article class="cartao-depoimento">
+-
+-                    <h3>
+-                        Gabriel Santos
+-                        <span>— 20 anos | Estudante</span>
+-                    </h3>
+-
+-                    <div class="estrelas">★★★★★</div>
+-
+-                    <p>
+-                        "A proposta de aprender sobre investimentos de uma
+-                        maneira simples é muito interessante."
+-                    </p>
+-
+-                </article>
+-
+-            </div>
+-
+-            <p class="aviso-depoimentos">
+-                Depoimentos ilustrativos. Utilize avaliações reais
+-                somente com autorização das pessoas.
+-            </p>
+-
+-        </section>
+-
+-    </main>
+-
+-
+-    <!-- Rodape -->
+-
+-    <footer class="rodape-site">
+-
+-        <div class="cabecalho-rodape">
+-
+-            <a href="#inicio" class="logo-site logo-rodape">
+-
+-                <span class="icone-logo">BJ</span>
+-
+-                <span>Bolso <strong>Jovem</strong></span>
+-
+-            </a>
+-
+-            <a href="#inicio" class="link-voltar-topo">
+-                Voltar ao topo ↑
+-            </a>
+-
+-        </div>
+-
+-
+-        <div class="conteudo-rodape">
+-
+-            <div>
+-
+-                <h2>Vamos nos conectar?</h2>
+-
+-                <p>
+-                    Acompanhe o Bolso Jovem e fique por dentro das novidades.
+-                </p>
+-
+-            </div>
+-
+-            <div class="chamada-rodape">
+-
+-                <p>Educação financeira para todos.</p>
+-
+-                <a href="cadastro.html" class="botao botao-escuro">
+-                    Inscreva-se
+-                </a>
+-
+-            </div>
+-
+-        </div>
+-
+-
+-        <div class="final-rodape">
+-
+-            <span>
+-                © 2026 Bolso Jovem.
+-            </span>
+-
+-            <div>
+-                <a href="#sobre-nos">Sobre</a>
+-                <a href="#recursos">Recursos</a>
+-                <a href="#avaliacoes">Avaliações</a>
+-            </div>
+-
+-        </div>
+-
+-    </footer>
+-
+-</body>
+-</html>
+diff --git a/home-page/style.css b/home-page/style.css
+deleted file mode 100644
+index 55a2555..0000000
+--- a/home-page/style.css
++++ /dev/null
+@@ -1,630 +0,0 @@
+-
+-/* Configuraçoes Gerais */
+-
+-html {
+-    scroll-behavior: smooth;
+-}
+-
+-body {
+-    background: #080808;
+-    color: #f5f5f5;
+-    font-family: 'Inter', Arial, sans-serif;
+-    line-height: 1.6;
+-}
+-
+-a {
+-    color: inherit;
+-    text-decoration: none;
+-}
+-
+-
+-/* Cabecalho*/
+-
+-.cabecalho {
+-    width: 100%;
+-    min-height: 82px;
+-    background: rgba(8, 8, 8, 0.96);
+-    border-bottom: 1px solid rgba(255, 193, 7, 0.35);
+-    position: sticky;
+-    top: 0;
+-    z-index: 10;
+-}
+-
+-.conteudo-cabecalho {
+-    width: min(1160px, 90%);
+-    min-height: 82px;
+-    margin: auto;
+-    display: flex;
+-    align-items: center;
+-    justify-content: space-between;
+-    gap: 28px;
+-}
+-
+-.logo-site {
+-    display: flex;
+-    align-items: center;
+-    gap: 10px;
+-    font-size: 20px;
+-    font-weight: 700;
+-    line-height: 1.1;
+-}
+-
+-.logo-site strong {
+-    color: #ffc107;
+-}
+-
+-.icone-logo {
+-    width: 42px;
+-    height: 42px;
+-    border-radius: 12px;
+-    background: linear-gradient(145deg, #ffd95a, #d99a00);
+-    color: #111;
+-    display: grid;
+-    place-items: center;
+-    font-size: 13px;
+-    font-weight: 800;
+-    border: 1px solid #ffe28a;
+-}
+-
+-.menu-navegacao {
+-    display: flex;
+-    align-items: center;
+-    gap: 34px;
+-}
+-
+-.menu-navegacao a {
+-    color: #d4d4d4;
+-    font-size: 14px;
+-    transition: color 0.2s ease;
+-}
+-
+-.menu-navegacao a:hover,
+-.menu-navegacao .link-ativo {
+-    color: #ffc107;
+-}
+-
+-.botoes-cabecalho {
+-    display: flex;
+-    align-items: center;
+-    gap: 12px;
+-}
+-
+-
+-/* Botoes */
+-
+-.botao {
+-    min-height: 42px;
+-    padding: 10px 22px;
+-    border-radius: 30px;
+-    display: inline-flex;
+-    align-items: center;
+-    justify-content: center;
+-    font-size: 13px;
+-    font-weight: 700;
+-    transition: transform 0.2s ease, background 0.2s ease;
+-}
+-
+-.botao:hover {
+-    transform: translateY(-2px);
+-}
+-
+-.botao-principal {
+-    color: #111;
+-    background: #ffc107;
+-    border: 1px solid #ffc107;
+-}
+-
+-.botao-principal:hover {
+-    background: #ffd54f;
+-}
+-
+-.botao-secundario {
+-    color: #f5f5f5;
+-    border: 1px solid #b88900;
+-    background: transparent;
+-}
+-
+-.botao-secundario:hover {
+-    background: rgba(255, 193, 7, 0.09);
+-}
+-
+-.botao-escuro {
+-    margin-top: 10px;
+-    color: #fff;
+-    background: #080808;
+-}
+-
+-
+-/* Apresentacao */
+-
+-.apresentacao {
+-    width: min(1160px, 90%);
+-    min-height: 570px;
+-    margin: auto;
+-    display: grid;
+-    grid-template-columns: 1fr 0.9fr;
+-    align-items: center;
+-    gap: 50px;
+-    padding: 85px 0 95px;
+-}
+-
+-.texto-apresentacao {
+-    max-width: 560px;
+-}
+-
+-.etiqueta-apresentacao {
+-    display: inline-block;
+-    border: 1px solid #b88900;
+-    color: #ffd54f;
+-    border-radius: 30px;
+-    padding: 7px 16px;
+-    font-size: 12px;
+-    margin-bottom: 22px;
+-    letter-spacing: 0.3px;
+-}
+-
+-.apresentacao h1 {
+-    font-size: clamp(42px, 5vw, 68px);
+-    line-height: 1.03;
+-    letter-spacing: -2px;
+-    margin-bottom: 22px;
+-}
+-
+-.apresentacao h1 span {
+-    color: #ffc107;
+-}
+-
+-.texto-apresentacao > p {
+-    max-width: 490px;
+-    color: #d0d0d0;
+-    font-size: 18px;
+-    margin-bottom: 30px;
+-}
+-
+-.botoes-apresentacao {
+-    display: flex;
+-    flex-wrap: wrap;
+-    gap: 14px;
+-}
+-
+-.imagem-apresentacao {
+-    min-height: 330px;
+-    display: flex;
+-    align-items: center;
+-    justify-content: center;
+-    position: relative;
+-}
+-
+-.ilustracao-carteira {
+-    width: 230px;
+-    height: 160px;
+-    border-radius: 24px;
+-    background: linear-gradient(145deg, #ffd54f, #d99a00);
+-    color: #111;
+-    display: grid;
+-    place-items: center;
+-    font-size: 82px;
+-    font-weight: 700;
+-    transform: rotate(-8deg);
+-    box-shadow: 0 25px 70px rgba(255, 193, 7, 0.2);
+-    position: relative;
+-}
+-
+-.ilustracao-carteira span {
+-    position: absolute;
+-    right: 20px;
+-    top: 18px;
+-    font-size: 28px;
+-}
+-
+-
+-/* Sessoes do s*/
+-
+-.secao-conteudo {
+-    width: min(1040px, 88%);
+-    margin: auto;
+-    padding: 85px 0;
+-}
+-
+-.titulo-conteudo {
+-    max-width: 650px;
+-    margin-bottom: 30px;
+-}
+-
+-.titulo-conteudo > span {
+-    color: #c99a13;
+-    text-transform: uppercase;
+-    font-size: 11px;
+-    font-weight: 700;
+-    letter-spacing: 1.5px;
+-}
+-
+-.titulo-conteudo h2 {
+-    color: #ffc107;
+-    font-size: clamp(29px, 4vw, 40px);
+-    line-height: 1.2;
+-    margin: 7px 0 14px;
+-}
+-
+-.titulo-conteudo h2 span {
+-    color: #f5f5f5;
+-}
+-
+-.titulo-conteudo > p,
+-.texto-sobre p {
+-    color: #d0d0d0;
+-    font-size: 15px;
+-}
+-
+-
+-/* SObre nos */
+-
+-.sobre-nos {
+-    display: grid;
+-    grid-template-columns: 0.7fr 1.3fr;
+-    gap: 65px;
+-    border-top: 1px solid #242424;
+-}
+-
+-.sobre-nos .titulo-conteudo {
+-    margin: 0;
+-}
+-
+-.texto-sobre > p {
+-    margin-bottom: 18px;
+-}
+-
+-.texto-sobre strong {
+-    color: #fff;
+-}
+-
+-.lista-missao-visao-valores {
+-    margin-top: 28px;
+-    display: grid;
+-    gap: 18px;
+-}
+-
+-.lista-missao-visao-valores h3 {
+-    color: #ffc107;
+-    font-size: 16px;
+-    margin-bottom: 3px;
+-}
+-
+-.lista-missao-visao-valores p {
+-    font-size: 14px;
+-}
+-
+-
+-/* Recursos */
+-
+-.recursos {
+-    border-top: 1px solid #242424;
+-}
+-
+-.lista-recursos {
+-    display: grid;
+-    grid-template-columns: repeat(2, 1fr);
+-    gap: 18px;
+-    margin-top: 35px;
+-}
+-
+-.cartao-recurso {
+-    min-height: 220px;
+-    padding: 28px;
+-    border: 1px solid #493800;
+-    border-radius: 16px;
+-    background: linear-gradient(145deg, #15130d, #0c0c0c 65%);
+-    transition: border-color 0.2s ease, transform 0.2s ease;
+-}
+-
+-.cartao-recurso:hover {
+-    border-color: #ffc107;
+-    transform: translateY(-4px);
+-}
+-
+-.numero-recurso {
+-    color: #ffc107;
+-    font-size: 12px;
+-    font-weight: 700;
+-    margin-bottom: 18px;
+-}
+-
+-.cartao-recurso h3 {
+-    font-size: 19px;
+-    margin-bottom: 10px;
+-}
+-
+-.cartao-recurso p {
+-    color: #c9c9c9;
+-    font-size: 14px;
+-}
+-
+-
+-/* parceria */
+-
+-.faixa-parceiros {
+-    border-top: 1px solid #9a7400;
+-    border-bottom: 1px solid #9a7400;
+-    padding: 24px 0;
+-    overflow: hidden;
+-}
+-
+-.lista-parceiros {
+-    width: min(1040px, 88%);
+-    margin: auto;
+-    display: flex;
+-    align-items: center;
+-    justify-content: space-between;
+-    gap: 25px;
+-}
+-
+-.espaco-logo-parceiro {
+-    min-width: 100px;
+-    color: #ffc107;
+-    text-align: center;
+-    font-size: 13px;
+-    font-weight: 700;
+-    opacity: 0.8;
+-}
+-
+-
+-/* Avaliacoes */
+-
+-.avaliacoes-usuarios {
+-    padding-bottom: 100px;
+-}
+-
+-.titulo-centralizado {
+-    text-align: center;
+-    max-width: 100%;
+-}
+-
+-.titulo-centralizado h2 {
+-    font-size: 28px;
+-}
+-
+-.avaliacao-geral {
+-    text-align: center;
+-    margin: 35px 0 55px;
+-}
+-
+-.avaliacao-geral p {
+-    font-weight: 600;
+-}
+-
+-.estrelas {
+-    color: #ffc107;
+-    letter-spacing: 3px;
+-    font-size: 17px;
+-}
+-
+-.avaliacao-geral span {
+-    color: #aaa;
+-    font-size: 12px;
+-}
+-
+-.lista-depoimentos {
+-    display: grid;
+-    grid-template-columns: repeat(2, 1fr);
+-    gap: 28px;
+-}
+-
+-.cartao-depoimento {
+-    border-left: 2px solid #b88900;
+-    padding: 8px 22px;
+-}
+-
+-.cartao-depoimento h3 {
+-    font-size: 15px;
+-    margin-bottom: 5px;
+-}
+-
+-.cartao-depoimento h3 span {
+-    color: #aaa;
+-    font-weight: 400;
+-}
+-
+-.cartao-depoimento p {
+-    color: #d0d0d0;
+-    font-size: 14px;
+-    margin-top: 10px;
+-}
+-
+-.aviso-depoimentos {
+-    color: #777;
+-    font-size: 11px;
+-    margin-top: 30px;
+-    text-align: center;
+-}
+-
+-
+-/* Rodape */
+-
+-.rodape-site {
+-    background: #d9aa22;
+-    color: #111;
+-    padding: 25px max(6%, calc((100% - 1160px) / 2)) 18px;
+-}
+-
+-.cabecalho-rodape,
+-.conteudo-rodape,
+-.final-rodape {
+-    display: flex;
+-    align-items: center;
+-    justify-content: space-between;
+-    gap: 25px;
+-}
+-
+-.logo-rodape strong {
+-    color: #fff;
+-}
+-
+-.logo-rodape .icone-logo {
+-    background: #111;
+-    color: #ffc107;
+-    border-color: #111;
+-}
+-
+-.link-voltar-topo {
+-    font-size: 13px;
+-    font-weight: 700;
+-}
+-
+-.conteudo-rodape {
+-    padding: 30px 0;
+-    border-bottom: 1px solid rgba(0, 0, 0, 0.25);
+-}
+-
+-.conteudo-rodape h2 {
+-    text-transform: uppercase;
+-    font-size: 16px;
+-    margin-bottom: 5px;
+-}
+-
+-.conteudo-rodape p {
+-    font-size: 13px;
+-}
+-
+-.chamada-rodape {
+-    text-align: right;
+-}
+-
+-.final-rodape {
+-    padding-top: 16px;
+-    font-size: 11px;
+-}
+-
+-.final-rodape div {
+-    display: flex;
+-    gap: 18px;
+-}
+-
+-
+-/* tela celular */
+-
+-@media (max-width: 760px) {
+-
+-    .conteudo-cabecalho {
+-        width: 92%;
+-        min-height: 72px;
+-        flex-wrap: wrap;
+-        gap: 12px;
+-        padding: 12px 0;
+-    }
+-
+-    .logo-site {
+-        font-size: 17px;
+-    }
+-
+-    .icone-logo {
+-        width: 36px;
+-        height: 36px;
+-    }
+-
+-    .menu-navegacao {
+-        order: 3;
+-        width: 100%;
+-        justify-content: center;
+-        gap: 28px;
+-        padding: 8px 0 3px;
+-    }
+-
+-    .menu-navegacao a {
+-        font-size: 12px;
+-    }
+-
+-    .botoes-cabecalho {
+-        gap: 7px;
+-    }
+-
+-    .botoes-cabecalho .botao {
+-        min-height: 34px;
+-        padding: 7px 12px;
+-        font-size: 11px;
+-    }
+-
+-    .apresentacao {
+-        grid-template-columns: 1fr;
+-        gap: 15px;
+-        padding: 65px 0 45px;
+-    }
+-
+-    .apresentacao h1 {
+-        font-size: clamp(39px, 11vw, 55px);
+-    }
+-
+-    .texto-apresentacao > p {
+-        font-size: 16px;
+-    }
+-
+-    .imagem-apresentacao {
+-        min-height: 190px;
+-    }
+-
+-    .ilustracao-carteira {
+-        width: 165px;
+-        height: 115px;
+-        font-size: 60px;
+-    }
+-
+-    .secao-conteudo {
+-        padding: 60px 0;
+-    }
+-
+-    .sobre-nos {
+-        grid-template-columns: 1fr;
+-        gap: 15px;
+-    }
+-
+-    .lista-recursos,
+-    .lista-depoimentos {
+-        grid-template-columns: 1fr;
+-    }
+-
+-    .cartao-recurso {
+-        min-height: auto;
+-    }
+-
+-    .lista-parceiros {
+-        justify-content: flex-start;
+-        overflow-x: auto;
+-        padding-bottom: 5px;
+-    }
+-
+-    .espaco-logo-parceiro {
+-        min-width: 90px;
+-    }
+-
+-    .cabecalho-rodape,
+-    .conteudo-rodape,
+-    .final-rodape {
+-        align-items: flex-start;
+-        flex-direction: column;
+-    }
+-
+-    .chamada-rodape {
+-        text-align: left;
+-    }
+-
+-    .final-rodape div {
+-        flex-wrap: wrap;
+-    }
+-}
+-
+-
+-@media (max-width: 390px) {
+-
+-    .botoes-cabecalho .botao {
+-        padding: 7px 9px;
+-        font-size: 10px;
+-    }
+-
+-    .apresentacao h1 {
+-        letter-spacing: -1.5px;
+-    }
+-
+-    .botoes-apresentacao .botao {
+-        width: 100%;
+-    }
+-
+-}
+diff --git a/pages/index.html b/pages/index.html
+index 5fc0870..3adf506 100644
+--- a/pages/index.html
++++ b/pages/index.html
+@@ -384,11 +384,11 @@
+ 
+                 <div class="card alerta">
+                     <div>
+-                        <img src="./img/Finanças/alerta-sino.svg" alt="" />
++                        <img src="./img/Finanças/alerta-sino.svg" class="sino-titulo"/>
+                         <h3>Alertas inteligentes de despesas</h3>
+                     </div>
+                     <div>
+-                        <img src="./img/Finanças/placa-atencao.svg" alt="" />
++                        <img src="./img/Finanças/placa-atencao.svg" alt="" class="placa-cuidado"/>
+                         <p><span>Alimentação:</span> Gasto acima do planejado. Cuidado!</p>
+                     </div>
+                     <div>
+@@ -399,20 +399,32 @@
+                         <p><span>Delivery:</span> Seu gasto aumentou este mês!</p>
+                     </div>
+                     <div>
+-                        <img src="./img/Finanças/placa-atencao.svg" alt="" />
++                        <img src="./img/Finanças/placa-atencao.svg" alt="" class="placa-cuidado"/>
+                         <p><span>Lazer:</span> Próximo do limite mensal.</p>
+                     </div>
+                 </div>
+             </section>
+ 
+             <section class="linha2">
+-                <div class="card">
+-                    <h3>Histórico Mensal: Entradas x Saídas</h3>
++                <div class="card historico-mensal">
++                    <div>
++                        <div class="cabecalho">
++                            <img src="./img/Finanças/historico-mensal-img.svg" alt="" class="logo-historico-mensal">
++                            <h3>Histórico Mensal: Entradas x Saídas</h3>
++                        </div>
++
++                        <img src="./img/Finanças/Grafico-historico-mensal.svg" alt="" class="grafico-historico-mensal">
++                    </div>
+                 </div>
+ 
+                 <div class="coluna-direita">
+-                    <div class="card">
+-                        <h3>Evolução de Gastos (OUT)</h3>
++                    <div class="card grafico-gastos-mini">
++                        <div class="cabecalho-gastos">
++                            <h3>Evolução de Gastos (OUT)</h3>
++                            <h3>></h3>
++                        </div>
++
++                        <img src="./img/Finanças/grafico-evolucao-gastos.svg" alt="">
+                     </div>
+                     <div class="mini-cards">
+                         <div class="card">
+diff --git a/pages/src/style.css b/pages/src/style.css
+index c2c79d1..40e96fc 100644
+--- a/pages/src/style.css
++++ b/pages/src/style.css
+@@ -339,17 +339,14 @@ main {
+     min-width: 0;
+     overflow: hidden;
+     min-height: 195px;
++    height: 382px;
++    box-sizing: border-box;
+ }
+ 
+ .linha1 .card h3 {
+     font-size: 50px;
+ }
+ 
+-.linha1 .card h2 {
+-    font-size: 20px;
+-}
+-
+-
+ .linha2 {
+     display: grid;
+     grid-template-columns: 1.2fr 1fr;
+@@ -361,6 +358,7 @@ main {
+     border: 1px solid var(--cor-dashboard);
+     min-width: 0;
+     min-height: 244px;
++    padding: 0px;
+ }
+ 
+ .coluna-direita {
+@@ -393,7 +391,7 @@ main {
+     justify-content: space-between;
+     gap: 20px;
+     padding: 6px 0;
+-    border-top: 2px solid var(--cor-texto);
++    border-bottom: 2px solid var(--cor-texto);
+ }
+ 
+ .transacao-info {
+@@ -402,7 +400,7 @@ main {
+ }
+ 
+ .transacao p {
+-    font-size: 18px;
++    font-size: 25px;
+     font-weight: bold;
+     margin: 0;
+     white-space: nowrap;
+@@ -413,19 +411,19 @@ main {
+     margin: 2px 0;
+ }
+ 
+-.transacao-nome-data h2 {
+-    font-size: 20px;
++.linha1 .card .transacao-nome-data h2 {
++    font-size: 32px;
+     font-weight: bold;
+ }
+ 
+-.transacao-nome-data p {
+-    font-size: 11px;
+-    font-weight: bold;
++.linha1 .card .transacao-nome-data p {
++    font-size: 13px;
++    font-weight: bolder;
+ }
+ 
+ .icone-transacao {
+-    width: 50px;
+-    height: 50px;
++    width: 57px;
++    height: 57px;
+     flex-shrink: 0;
+ }
+ 
+@@ -452,7 +450,7 @@ main {
+ .grafico-gastos {
+     display: block;
+     width: 100%;
+-    max-width: 330px;
++    max-width: 460px;
+     height: auto;
+ }
+ 
+@@ -491,7 +489,14 @@ main {
+ .alerta {
+     display: flex;
+     flex-direction: column;
+-    gap: 14px;
++    gap: 47px;
++}
++
++.sino-titulo {
++    width: 40px;
++    height: 40px;
++    flex-shrink: 0;
++    object-fit: contain;
+ }
+ 
+ .alerta > div {
+@@ -503,48 +508,94 @@ main {
+ 
+ .alerta > div:first-child h3 {
+     margin: 0;
+-    font-size: 18px;
++    font-size: 25px;
+ }
+ 
+-.alerta img {
+-    width: 24px;
+-    height: 24px;
+-    flex-shrink: 0;
+-    object-fit: contain;
+-}
+ 
+ .alerta p {
+     margin: 0;
+-    font-size: 14px;
++    font-size: 20px;
+     line-height: 1.35;
+ }
+ 
++.alerta p span {
++    font-weight: bold;
++    font-size: 21px;
++}
++
+ .Circulo-delivery {
+     position: relative;
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+-    width: 28px;
+-    height: 28px;
++    width: 55px;
++    height: 55px;
+     flex-shrink: 0;
+ }
+ 
++.Circulo-delivery img:last-child {
++    position: absolute;
++    inset: 0;
++    width: 100%;
++    height: 100%;
++}
++
+ .Circulo-delivery img:first-child {
+-    width: 24px;
+-    height: 24px;
++    position: relative;
++    z-index: 1;
++    width: 37px;
++    height: 37px;
+ }
+ 
+-.Circulo-delivery img:last-child {
+-    position: absolute;
+-    top: -2px;
+-    right: -2px;
+-    width: 10px;
+-    height: 10px;
++.placa-cuidado {
++    display: block;
++    height: 50px;
++    width: 50px;
++    object-fit: contain;
++}
++
++.cabecalho {
++    display: flex;
++    align-items: center;
++    justify-content: center;
++}
++
++.cabecalho h3 {
++    font-size: 30px;
++}
++
++.cabecalho {
++    display: flex;
++    align-items: center;
++    gap: 12px;
++}
++
++.logo-historico-mensal {
++    display: block;
++    height: 40px;
++    width: 40px;
++}
++
++.grafico-historico-mensal {
++    display: block;
++    width: 627px;
++    max-width: 100%;
++    height: 334px;
++    margin: 0 auto;
++}
++
++.historico-mensal {
++    height: 482px;
++    width: 733px;
++}
++.cabecalho-gastos {
++    display: flex;
++    justify-content: space-between;
+ }
+ 
+ /* ==========================================================
+ 7. TELA METAS
+-   ========================================================== */
++========================================================== */
+ .meta {
+     display: grid;
+     grid-template-columns: auto 1fr auto;
+@@ -1128,13 +1179,13 @@ body.deslogado .acesso {
+     line-height: 1.3;
+ }
+ 
+-<<<<<<< HEAD:src/style.css
++
+ .botao-educacional {
+     background-color: #423821;
+     border-radius: 30px;
+     height: 35px;
+ }
+-=======
++
+ /* ==========================================================
+ 12. RESPONSIVIDADE
+    ========================================================== */
+@@ -1277,4 +1328,3 @@ body.deslogado .acesso {
+         flex-wrap: wrap;
+     }
+ }
+->>>>>>> 3be1053c232a8687a64482ff281c4a6745305635:pages/src/style.css

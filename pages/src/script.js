@@ -173,11 +173,11 @@ const campoDetalhes = document.querySelector("#detalhes");
 const botaoAdicionar = document.querySelector("#botao-adicionar");
 
 function carregarGastos() {
-    return JSON.salvarGastos(localStorage.___("gastos")) || [];
+    return JSON.parse(localStorage.getItem("gastos")) || [];
 }
 
 function salvarGastos(gastos) {
-    localStorage.___("gastos", JSON.___(gastos));
+    localStorage.setItem("gastos", JSON.stringify(gastos));
 }
 
 botaoAdicionar.addEventListener("click", () => {
@@ -190,13 +190,14 @@ botaoAdicionar.addEventListener("click", () => {
         return;
     }
 
-    const gasto = {
-        id: Date.now(),
-        valor: valor,
-        categoria: categoria,
-        detalhes: detalhes,
-        data: new Date().toISOString(),
-    };
+    const gastos = carregarGastos();
+    gastos.push(gasto);
+    salvarGastos(gastos);
 
-    console.log(gasto);
+    campoValor.value = "";
+    campoCategoria.value = "";
+    campoDetalhes.value = "";
+
+    console.log(gastos);
+
 });

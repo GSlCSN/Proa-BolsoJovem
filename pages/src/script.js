@@ -1,4 +1,4 @@
-const links = document.querySelectorAll(".navlinks a, .usuario, .atalho-icone a");
+const links = document.querySelectorAll(".navlinks a, .usuario, .atalho-icone a, .selo-plano");
 const telas = document.querySelectorAll(".tela");
 const acesso = document.querySelector(".acesso");
 
@@ -242,3 +242,14 @@ function renderizarGastos() {
 }
 
 renderizarGastos();
+
+// Excluir gasto
+document.querySelector("#todos-gastos").addEventListener("click", (evento) => {
+    const botao = evento.target.closest(".excluir-gasto");
+    if (!botao) return;
+
+    const id = Number(botao.dataset.id);
+    const gastos = carregarGastos().filter((gasto) => gasto.id !== id);
+    salvarGastos(gastos);
+    renderizarGastos();
+});
